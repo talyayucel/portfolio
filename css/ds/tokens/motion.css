@@ -1,0 +1,8 @@
+:root{
+  --ease-standard:ease; /* @kind other */
+  --duration-fast:0.2s; /* @kind other */
+  --duration-medium:0.35s; /* @kind other */
+  --duration-slow:0.7s; /* @kind other */
+  --lift-card:-6px;
+  --lift-button:-2px;
+}

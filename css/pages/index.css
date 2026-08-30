@@ -1,0 +1,6 @@
+@keyframes dotPulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.35); } }
+    img[data-fit="contain"] { object-fit: contain !important; background: #fff; padding: 22px; }
+    img[data-pos="right"] { object-position: right center; }
+    img[data-pos="itsy"] { object-position: 34% 56%; }
+    body { cursor: none; }
+    a, button { cursor: none; }

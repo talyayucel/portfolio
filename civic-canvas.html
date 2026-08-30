@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Civic Canvas — Strategy & Business Design</title>
+<script src="js/support.js"></script>
+<script src="js/civic-canvas.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="css/ds/tokens/fonts.css">
+  <link rel="stylesheet" href="css/ds/tokens/colors.css">
+  <link rel="stylesheet" href="css/ds/tokens/typography.css">
+  <link rel="stylesheet" href="css/ds/tokens/spacing.css">
+  <link rel="stylesheet" href="css/ds/tokens/radius.css">
+  <link rel="stylesheet" href="css/ds/tokens/shadow.css">
+  <link rel="stylesheet" href="css/ds/tokens/motion.css">
+  <link rel="stylesheet" href="css/ds/base.css">
+  <link rel="stylesheet" href="css/ds/components.css">
+  <link rel="stylesheet" href="css/ds/styles.css">
+  <script src="js/ds-bundle.js"></script>
+  <link rel="stylesheet" href="css/responsive.css">
+</helmet>
+
+<div class="wrap" style="padding: 28px var(--container-pad); display: flex; justify-content: space-between; align-items: center;">
+  <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 8px;">
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 9 }}" hint-size="9px,9px"></x-import>
+    Talya Yücel
+  </a>
+  <div style="display: flex; align-items: center; gap: 28px;">
+    <a href="index.html#strategy" style="font-size: .92rem; font-weight: 500; color: var(--text-body);">← Back to work</a>
+    <a href="about.html" style="font-size: .92rem; font-weight: 500; color: var(--text-body);">About</a>
+  </div>
+</div>
+
+<div class="wrap" style="display: flex; gap: 8px; flex-wrap: wrap; padding-bottom: 8px;">
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Tag" hint-size="auto,30px">Strategy</x-import>
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Tag" hint-size="auto,30px">Organizational Design</x-import>
+</div>
+
+<section data-grid="hero" class="wrap" style="padding: 24px var(--container-pad) 56px; display: grid; grid-template-columns: 1.02fr .98fr; gap: 56px; align-items: center;">
+  <div>
+    <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Managing Change by Design · Semester Project
+    </div>
+    <h1 style="font-family: var(--font-display); font-size: clamp(2.2rem,5vw,3.7rem); font-weight: 700; color: var(--text-heading); line-height: 1.06; margin-top: 18px;">The Civic Organization Canvas</h1>
+    <p style="max-width: 48ch; font-size: 1.1rem; line-height: 1.75; color: var(--text-body); margin-top: 22px;">A practical framework for culturally sustainable organizations.</p>
+    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px;">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Nine dimensions</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">A3 canvas</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Companion document</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">14 slides</x-import>
+    </div>
+  </div>
+  <div data-reveal="1" onClick="{{ openCanvas }}" style="opacity: 0; transform: translateY(24px); border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-soft); cursor: pointer; background: #fff;">
+    <img src="assets/strategy/civic-canvas/canvas-a3.png" alt="The Civic Organization Canvas — A3 printable canvas" style="width: 100%; display: block;" />
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom: 72px;">
+  <div data-grid="stats" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding: 26px 0; border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);">
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Team</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">Ernesto Andres Sanchez Proaño &amp; Eylül Talya Yücel</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Course</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">Managing Change by Design, M.A. Innovation Design Management</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Instructor</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">Prof. Johannes Kiessler</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Date</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;"><strong>08.07.2026</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom: 96px;">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>The Starting Question
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Can Olivetti's coherence become a method?</h2>
+    </div>
+  </div>
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1.15fr .85fr; gap: 24px;">
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 28px; padding: 40px 44px;">
+      <p style="font-size: 1.02rem; line-height: 1.8; color: var(--text-body);">Adriano Olivetti built something most management theory still struggles to explain: <strong>a company that was simultaneously more profitable, more humane, more beautiful, and more socially responsible than its competitors — sustained for nearly three decades.</strong> His model wasn't a set of independent initiatives; design, architecture, culture, management, and community investment reinforced each other as one coherent system.</p>
+    </div>
+    <div style="background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%); border-radius: 28px; padding: 40px 44px; color: #fff;">
+      <div style="font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: rgba(255,255,255,.72);">Our task</div>
+      <p style="margin-top: 14px; font-size: 1.02rem; line-height: 1.8; color: rgba(255,255,255,.94);">Design a canvas — comparable in form and ambition to Osterwalder's Business Model Canvas — that turns Olivetti's system into a tool any organization can use to diagnose itself and plan a more culturally sustainable path forward.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>The Gap We Address
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Purpose statements rarely reach daily decisions</h2>
+      </div>
+      <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Organizations today are expected to create value beyond financial performance. Purpose, sustainability, and social responsibility are declared everywhere, but they often stay disconnected from what actually gets built, funded, and rewarded.</p>
+    </div>
+    <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;">
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+        <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">01</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--text-heading); margin-top: 14px;">Most tools are checklists</h3>
+        <p style="margin-top: 12px; font-size: .98rem; line-height: 1.8; color: var(--text-body);">Best-practice lists treat purpose, culture, and design as separate boxes to tick.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+        <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">02</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--text-heading); margin-top: 14px;">Values live on slides, not in decisions</h3>
+        <p style="margin-top: 12px; font-size: .98rem; line-height: 1.8; color: var(--text-body);">Commitments rarely show up in the product, the org chart, or what gets measured.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+        <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">03</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--text-heading); margin-top: 14px;">No one checks for coherence</h3>
+        <p style="margin-top: 12px; font-size: .98rem; line-height: 1.8; color: var(--text-body);">A company can excel on one dimension while quietly undermining itself on another.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Foundations
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Built on established theory, tested against Olivetti</h2>
+    </div>
+  </div>
+
+  <div data-grid="five" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px;">
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 26px;">
+      <div style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--accent);">1984</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Freeman</h3>
+      <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">Stakeholder Theory</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 26px;">
+      <div style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--accent);">1991</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Carroll</h3>
+      <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">CSR Pyramid</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 26px;">
+      <div style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--accent);">2005</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Ghoshal</h3>
+      <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">Critique of Management Theory</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 26px;">
+      <div style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--accent);">2010</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Schein</h3>
+      <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">Organizational Culture</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 26px;">
+      <div style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--accent);">2010</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Osterwalder &amp; Pigneur</h3>
+      <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">Business Model Canvas</p>
+    </div>
+  </div>
+
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: var(--accent-tint); border-radius: 18px; padding: 34px 36px; margin-top: 24px;">
+    <p style="font-size: 1.02rem; line-height: 1.8; color: var(--accent-strong); max-width: 84ch;">Olivetti's organization is not one input among many — it is the <strong>primary empirical case</strong> demonstrating how purpose, design, governance, and community can function as one integrated system, rather than parallel initiatives.</p>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>The Canvas at a Glance
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Nine dimensions, one interconnected system</h2>
+      </div>
+      <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Each dimension asks one question and can be answered with short notes, keywords, or sticky notes. Filled in order, 1 to 9.</p>
+    </div>
+
+    <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+      <sc-for list="{{ dimensions }}" as="d" hint-placeholder-count="9">
+        <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px; display: flex; flex-direction: column; gap: 12px;">
+          <div style="display: flex; align-items: center; justify-content: space-between;">
+            <span style="display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 100px; background: var(--accent-tint); color: var(--accent-strong); font-family: var(--font-display); font-size: .95rem; font-weight: 700;">{{ d.n }}</span>
+            <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>
+          </div>
+          <h3 style="font-family: var(--font-display); font-size: 1.14rem; font-weight: 700; color: var(--text-heading); line-height: 1.25;">{{ d.title }}</h3>
+          <p style="font-size: .92rem; line-height: 1.7; color: var(--accent); font-style: italic;">{{ d.lede }}</p>
+          <p style="font-size: .95rem; line-height: 1.75; color: var(--text-body);">{{ d.body }}</p>
+        </div>
+      </sc-for>
+    </div>
+
+    <figure data-reveal="1" onClick="{{ openCanvas }}" style="opacity: 0; transform: translateY(24px); margin: 24px 0 0; cursor: pointer; background: #fff; border: 1px solid var(--border-default); border-radius: 18px; overflow: hidden; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/strategy/civic-canvas/canvas-a3.png" alt="The Civic Organization Canvas — A3 landscape, printable and digitally fillable" loading="lazy" style="width: 100%; height: auto; display: block;" />
+      <figcaption style="padding: 14px 18px 16px; font-size: .82rem; line-height: 1.5; color: var(--text-meta);">The final deliverable — A3 landscape, printable and digitally fillable.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Why This Architecture
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">A sequence, not a checklist</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Each dimension builds on the one before it — from why the organization exists, to how that purpose is lived, to whether it can survive and be measured over time.</p>
+  </div>
+
+  <div data-grid="four" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
+    <div style="background: var(--accent-tint); border-radius: 18px; padding: 30px 32px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Foundation</div>
+      <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--accent-strong); line-height: 1; margin-top: 10px;">1–2</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--accent-strong); margin-top: 16px;">Purpose &amp; Stakeholders</h3>
+      <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--accent-strong);">Why we exist, and for whom.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Practice</div>
+      <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--accent-pale); line-height: 1; margin-top: 10px;">3–6</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 16px;">Lived &amp; Ecosystem Dimensions</h3>
+      <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">How purpose shows up internally and externally.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Continuity</div>
+      <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--accent-pale); line-height: 1; margin-top: 10px;">7–8</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 16px;">Governance &amp; Measurement</h3>
+      <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">What sustains and verifies it over time.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Evaluation</div>
+      <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--accent-pale); line-height: 1; margin-top: 10px;">9</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 16px;">System Coherence Check</h3>
+      <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">Where the parts align, or contradict.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Two Dimensions Up Close
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Where the framework does its hardest work</h2>
+      </div>
+    </div>
+
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: #fff; border: 1px solid var(--border-default); border-radius: 28px; padding: 40px 44px;">
+      <div style="display: flex; align-items: center; gap: 14px;">
+        <span style="display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 100px; background: var(--accent); color: #fff; font-family: var(--font-display); font-size: 1rem; font-weight: 700;">7</span>
+        <h3 style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.7rem); font-weight: 700; color: var(--text-heading);">Governance &amp; Continuity</h3>
+      </div>
+      <p style="margin-top: 18px; font-size: 1rem; line-height: 1.8; color: var(--accent); font-style: italic;">“What keeps the purpose alive beyond one leader or moment?”</p>
+      <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body); max-width: 84ch;">The structures — board oversight, ownership, succession — that keep civic purpose alive once the founder isn't making every call. This is the answer to the biggest risk in any purpose-driven company: founder dependency.</p>
+      <div style="margin-top: 24px; background: var(--surface-alt); border-radius: 18px; padding: 26px 30px;">
+        <p style="font-size: .98rem; line-height: 1.8; color: var(--text-body);"><strong>Patagonia's founder transferred ownership into a trust and a nonprofit,</strong> specifically so the company's purpose couldn't be undone by a future sale.</p>
+      </div>
+      <div style="margin-top: 16px; background: var(--accent-tint); border-radius: 18px; padding: 26px 30px;">
+        <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">The stress test</div>
+        <p style="margin-top: 10px; font-size: .98rem; line-height: 1.8; color: var(--accent-strong); font-style: italic;">Would this organization's values survive the founder getting hit by a bus tomorrow? If the honest answer is no — that's the gap this dimension is meant to catch.</p>
+      </div>
+    </div>
+
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: #fff; border: 1px solid var(--border-default); border-radius: 28px; padding: 40px 44px; margin-top: 24px;">
+      <div style="display: flex; align-items: center; gap: 14px;">
+        <span style="display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 100px; background: var(--accent); color: #fff; font-family: var(--font-display); font-size: 1rem; font-weight: 700;">9</span>
+        <h3 style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.7rem); font-weight: 700; color: var(--text-heading);">System Coherence Check</h3>
+      </div>
+      <p style="margin-top: 18px; font-size: 1rem; line-height: 1.8; color: var(--accent); font-style: italic;">“Where do the parts reinforce or contradict one another?”</p>
+      <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body); max-width: 84ch;">Not a tenth topic — this step brings the previous eight dimensions together to name the strongest alignment, the biggest contradiction, and one intervention that could move several dimensions at once.</p>
+      <div data-grid="three" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px;">
+        <div style="background: var(--surface-alt); border-radius: 18px; padding: 24px 26px;">
+          <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Strongest alignment</div>
+          <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Where dimensions reinforce each other today.</p>
+        </div>
+        <div style="background: var(--surface-alt); border-radius: 18px; padding: 24px 26px;">
+          <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Biggest contradiction</div>
+          <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">The one gap dragging the most other dimensions down, often Governance.</p>
+        </div>
+        <div style="background: var(--surface-alt); border-radius: 18px; padding: 24px 26px;">
+          <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">One intervention</div>
+          <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">A single move that could shift several dimensions at once.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Putting It Into Practice
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">How to use the canvas</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Works best as a facilitated group exercise — leadership, employees, product and service people, ops, and anyone customer- or community-facing, ideally alongside actual stakeholder voices.</p>
+  </div>
+
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; flex-direction: column; gap: 14px;">
+    <sc-for list="{{ steps }}" as="s" hint-placeholder-count="8">
+      <div style="display: flex; align-items: flex-start; gap: 20px; background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 22px 28px;">
+        <span style="flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 100px; background: var(--accent-tint); color: var(--accent-strong); font-family: var(--font-display); font-size: .9rem; font-weight: 700;">{{ s.n }}</span>
+        <p style="font-size: 1rem; line-height: 1.7; color: var(--text-body);">{{ s.text }}</p>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Being Honest About Its Limits
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">A reflective framework, not a scoring tool</h2>
+      </div>
+    </div>
+    <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading);">Qualitative by design</h3>
+        <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Purpose and coherence rely on judgement, not fixed metrics.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading);">Evidence-dependent</h3>
+        <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Its usefulness depends on the quality and honesty of the evidence brought into the room.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading);">Needs contextual adaptation</h3>
+        <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Built to work across sectors, but some dimensions may need reframing.</p>
+      </div>
+    </div>
+    <p data-reveal="1" style="opacity: 0; transform: translateY(24px); margin-top: 24px; font-size: 1rem; line-height: 1.8; color: var(--text-meta); font-style: italic; max-width: 84ch;">A rigorous framework acknowledges what it does not cover — a sign of intellectual maturity, not weakness.</p>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%); border-radius: 36px; padding: clamp(48px,7vw,88px) clamp(36px,6vw,80px); position: relative; overflow: hidden;">
+    <span style="position: absolute; top: -140px; right: -110px; width: 420px; height: 420px; border-radius: 100px; background: rgba(255,255,255,.07);"></span>
+    <p style="position: relative; font-family: var(--font-display); font-size: clamp(1.5rem,3.4vw,2.5rem); font-weight: 700; line-height: 1.22; color: #fff; max-width: 46ch;">Cultural sustainability isn't one initiative. It's every part of the organization pointing the same direction.</p>
+    <p style="position: relative; margin-top: 26px; font-size: 1rem; line-height: 1.8; color: rgba(255,255,255,.82); max-width: 66ch;">That is the lesson drawn from Olivetti, and the method built so any organization can act on it.</p>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Presentation Excerpt
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">All Slides</h2>
+      </div>
+      <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Every slide from the fourteen-slide presentation — click to browse.</p>
+    </div>
+
+    <div data-grid="stats" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+      <sc-for list="{{ thumbs }}" as="t" hint-placeholder-count="8">
+        <button type="button" onClick="{{ t.onOpen }}" style="position: relative; padding: 0; border: 1px solid var(--border-default); background: #fff; border-radius: 18px; overflow: hidden; cursor: pointer; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+          <img src="{{ t.src }}" alt="Presentation slide" loading="lazy" style="width: 100%; height: auto; display: block;" />
+          <span style="position: absolute; right: 10px; bottom: 10px; padding: 4px 10px; border-radius: 100px; background: rgba(18,74,104,.78); backdrop-filter: blur(4px); color: #fff; font-size: .68rem; letter-spacing: .04em;">{{ t.label }}</span>
+        </button>
+      </sc-for>
+    </div>
+
+    <div data-grid="stats" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border-default);">
+      <div>
+        <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Team</div>
+        <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Ernesto Andres Sanchez Proaño, Eylül Talya Yücel</div>
+      </div>
+      <div>
+        <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Course</div>
+        <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Managing Change by Design</div>
+      </div>
+      <div>
+        <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Program</div>
+        <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">M.A. Innovation Design Management, University of Europe for Applied Sciences</div>
+      </div>
+      <div>
+        <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Deliverables</div>
+        <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Companion document, A3 canvas, 14-slide presentation</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 72px var(--container-pad);">
+  <div data-grid="two" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+    <a href="nourish.html" style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 32px; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">← Previous</div>
+      <div style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.8rem); font-weight: 700; color: var(--text-heading); margin-top: 8px;">Nourish</div>
+    </a>
+    <a href="index.html#strategy" style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 32px; text-align: right; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Next →</div>
+      <div style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.8rem); font-weight: 700; color: var(--text-heading); margin-top: 8px;">All work</div>
+    </a>
+  </div>
+</section>
+
+<footer style="padding: 48px 0 64px;">
+  <div class="wrap" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--text-meta); font-size: var(--size-caption); letter-spacing: var(--tracking-meta); text-transform: uppercase; text-align: center;">
+    <span>© 2026 Eylül Talya Yücel</span>
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 6 }}" hint-size="6px,6px"></x-import>
+    <span>Industrial Design · Innovation Design Management</span>
+  </div>
+</footer>
+
+<sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Lightbox" open="{{ true }}" images="{{ lbImages }}" title="{{ lbTitle }}" index="{{ lbIndex }}" on-index-change="{{ onIndexChange }}" on-close="{{ onClose }}" hint-size="100%,100%"></x-import>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>const Component = window.__pageLogic(DCLogic, React);</script>
+</body>
+</html>

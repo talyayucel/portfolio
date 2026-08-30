@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eylül Talya Yücel — Industrial Designer</title>
+<script src="js/support.js"></script>
+<script src="js/index.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="css/ds/tokens/fonts.css">
+  <link rel="stylesheet" href="css/ds/tokens/colors.css">
+  <link rel="stylesheet" href="css/ds/tokens/typography.css">
+  <link rel="stylesheet" href="css/ds/tokens/spacing.css">
+  <link rel="stylesheet" href="css/ds/tokens/radius.css">
+  <link rel="stylesheet" href="css/ds/tokens/shadow.css">
+  <link rel="stylesheet" href="css/ds/tokens/motion.css">
+  <link rel="stylesheet" href="css/ds/base.css">
+  <link rel="stylesheet" href="css/ds/components.css">
+  <link rel="stylesheet" href="css/ds/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/ds-bundle.js"></script>
+  <link rel="stylesheet" href="css/pages/index.css">
+</helmet>
+
+<div id="loader" style="position: fixed; inset: 0; z-index: 100000; background: var(--color-paper, #fff); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; clip-path: circle(150% at 50% 50%); transition: clip-path 1.1s cubic-bezier(.16,1,.3,1);">
+  <div id="loader-dot" style="width: 18px; height: 18px; border-radius: 50%; background: var(--accent); animation: dotPulse 1s cubic-bezier(.16,1,.3,1) infinite; transition: transform .8s cubic-bezier(.16,1,.3,1);"></div>
+  <div id="loader-count" style="font-family: var(--font-body); font-weight: 300; font-size: .78rem; letter-spacing: .22em; color: var(--text-meta);">0%</div>
+</div>
+
+<div id="page" style="visibility: hidden;">
+
+<button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" onClick="{{ toggleNav }}">
+  <span></span><span></span><span></span>
+</button>
+<nav class="nav-drawer">
+  <a href="#work" onClick="{{ closeNav }}">Work</a>
+  <a href="#branding" onClick="{{ closeNav }}">Branding</a>
+  <a href="#strategy" onClick="{{ closeNav }}">Strategy</a>
+  <a href="about.html">About</a>
+  <a href="#contact" onClick="{{ closeNav }}">Get in touch</a>
+</nav>
+
+<x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.NavBar" name="Talya Yücel" links="{{ navLinks }}" cta-label="Get in touch" cta-href="#contact" hint-size="100%,72px"></x-import>
+
+<header id="top" style="padding: 220px 0 200px; position: relative; overflow: hidden;">
+  <div data-collage="1" aria-hidden="true" style="position: absolute; inset: 0; z-index: 0; pointer-events: none;">
+    <img data-float="1" data-depth=".030" data-rot="3" data-amp="5" data-period="9200" data-phase="0" src="assets/sketch/solids-01.png" alt="" style="position: absolute; left: 1%; top: 15%; width: min(140px, 12vw); opacity: .18; will-change: transform;" />
+    <img data-float="1" data-depth=".065" data-rot="-4" data-amp="8" data-period="7600" data-phase="1.7" src="assets/sketch/solids-02.png" alt="" style="position: absolute; right: 3%; top: 11%; width: min(322px, 25vw); opacity: 1; will-change: transform;" />
+    <img data-float="1" data-depth=".042" data-rot="-6" data-amp="6" data-period="10400" data-phase="3.1" src="assets/sketch/solids-03.png" alt="" style="position: absolute; right: 1%; bottom: 40%; width: min(112px, 10vw); opacity: 1; will-change: transform;" />
+    <img data-float="1" data-depth=".078" data-rot="5" data-amp="9" data-period="8300" data-phase="4.4" src="assets/sketch/solids-04.png" alt="" style="position: absolute; right: 17%; bottom: 1%; width: min(276px, 22vw); opacity: 1; will-change: transform;" />
+    <img data-float="1" data-depth=".055" data-rot="-3" data-amp="7" data-period="11200" data-phase="2.3" src="assets/sketch/solids-05.png" alt="" style="position: absolute; left: 4%; bottom: 2%; width: min(152px, 13vw); opacity: .18; will-change: transform;" />
+    <img data-float="1" data-depth=".022" data-rot="7" data-amp="4" data-period="12600" data-phase="5.6" src="assets/sketch/solids-06.png" alt="" style="position: absolute; right: 31%; top: 16%; width: min(104px, 9vw); opacity: 1; will-change: transform;" />
+  </div>
+  <div class="wrap" style="position: relative; z-index: 1;">
+    <div class="section-label" style="display: flex; align-items: center; gap: 8px;">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>
+      Industrial Design · Innovation Design Management
+    </div>
+    <h1 style="font-size: var(--size-h1); font-weight: 700; letter-spacing: var(--tracking-tight); line-height: var(--leading-tight); margin-top: 14px;">
+      <span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; color: var(--accent-pale); transform: translateY(110%);">Hello,</span></span>
+      <span style="display: block; overflow: hidden;"><span data-line="2" style="display: block; color: var(--accent-soft); transform: translateY(110%);">It's</span></span>
+      <span style="display: block; overflow: hidden; padding-bottom: .14em;"><span data-line="3" style="display: block; color: var(--accent); transform: translateY(110%);">Talya.</span></span>
+    </h1>
+    <p data-reveal="1" style="opacity: 0; transform: translateY(24px); margin-top: 48px; font-size: .92rem; line-height: 1.7; color: var(--text-body); max-width: 92ch;">I’m an Industrial Designer working across products, experiences, and strategy — using design to make complex challenges clearer, more meaningful, and more human.</p>
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 14px; margin-top: 36px; flex-wrap: wrap;">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Button" variant="primary" href="#work" hint-size="auto,44px">See the work</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Button" variant="ghost" href="#contact" hint-size="auto,44px">Get in touch</x-import>
+    </div>
+  </div>
+</header>
+
+<section class="wrap" id="work" style="padding: 0 var(--container-pad) 88px;">
+  <div id="strategy" data-reveal="1" style="opacity: 0; transform: translateY(24px);">
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SectionHeader" eyebrow="Selected Work" title="Strategy &amp; Business Design" description="Five master's projects in Innovation Design Management — a brand strategy analysis of a Berlin coffee chain, a business model for rebuilding trust in everyday food decisions, a framework for culturally sustainable organizations, and a product strategy for participatory recycling." hint-size="100%,auto"></x-import>
+  </div>
+  <div data-stagger="1" data-rail="cards2" style="display: flex; gap: 28px; margin: 38px calc(var(--container-pad) * -1) 0; padding: 6px var(--container-pad) 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: var(--container-pad); overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch;">
+    <sc-for list="{{ strategy }}" as="p" hint-placeholder-count="2">
+      <div data-reveal="1" data-card="1" onClick="{{ p.onOpen }}" style-hover="--h: 1" style="opacity: 0; transform: translateY(24px) scale(.92); flex: 0 0 calc((100% - 28px) / 2); scroll-snap-align: start; position: relative; border-radius: 28px; overflow: hidden; background: var(--surface-alt); aspect-ratio: 16 / 10;">
+        <img src="{{ p.cover }}" alt="{{ p.title }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1 + var(--h, 0) * .055)); transition: transform .9s cubic-bezier(.16,1,.3,1);" />
+        <div data-scrim="1" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(9,11,13,.80) 0%, rgba(9,11,13,.34) 40%, rgba(9,11,13,0) 70%); opacity: var(--h, 0); transition: opacity .55s cubic-bezier(.16,1,.3,1);"></div>
+        <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 34px; color: #fff; transform: translateY(calc((1 - var(--h, 0)) * 18px)); opacity: var(--h, 0); transition: transform .6s cubic-bezier(.16,1,.3,1), opacity .5s cubic-bezier(.16,1,.3,1);">
+          <div data-card-tags="1" style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <sc-for list="{{ p.tags }}" as="t" hint-placeholder-count="2">
+              <span style="font-family: var(--font-body); font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; padding: 5px 12px; border-radius: 100px; border: 1px solid rgba(255,255,255,.34); color: rgba(255,255,255,.9);">{{ t }}</span>
+            </sc-for>
+          </div>
+          <h3 style="font-family: var(--font-display); font-size: 1.55rem; margin-top: 16px; letter-spacing: var(--tracking-tight);">{{ p.title }}</h3>
+          <p data-card-desc="1" style="font-family: var(--font-body); font-size: .84rem; line-height: 1.6; color: rgba(255,255,255,.82); margin-top: 8px; max-width: 46ch;">{{ p.oneliner }}</p>
+          <div data-card-meta="1" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 18px; font-family: var(--font-body); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.66);">
+            <span>{{ p.partner }}</span>
+            <strong style="color: #fff;">{{ p.year }}</strong>
+          </div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+
+  <div data-railbar="1" style="display: flex; align-items: center; gap: 12px; margin-top: 26px;">
+    <div style="position: relative; flex: 1; height: 2px; border-radius: 100px; background: var(--border-default); overflow: hidden;">
+      <span data-railbar-fill="1" style="position: absolute; top: 0; left: 0; height: 100%; width: 40%; border-radius: 100px; background: var(--accent); transform: translateX(0);"></span>
+    </div>
+    <span data-railbar-dot="1" style="width: 6px; height: 6px; border-radius: 50%; flex: none; background: var(--accent-pale); transition: background .3s ease;"></span>
+  </div>
+
+  <div id="product" data-worksection="1" style="margin-top: 116px;">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px);">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SectionHeader" eyebrow="Selected Work" title="Product Design" description="Four projects spanning service design, transportation, sustainability and public space." hint-size="100%,auto"></x-import>
+    </div>
+    <div data-stagger="1" data-rail="cards2" style="display: flex; gap: 28px; margin: 38px calc(var(--container-pad) * -1) 0; padding: 6px var(--container-pad) 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: var(--container-pad); overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch;">
+      <sc-for list="{{ projects }}" as="b" hint-placeholder-count="4">
+        <div data-reveal="1" data-card="1" onClick="{{ b.onOpen }}" style-hover="--h: 1" style="opacity: 0; transform: translateY(24px) scale(.92); flex: 0 0 calc((100% - 28px) / 2); scroll-snap-align: start; position: relative; border-radius: 28px; overflow: hidden; background: var(--surface-alt); aspect-ratio: 16 / 10;">
+          <img src="{{ b.cover }}" alt="{{ b.alt }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1 + var(--h, 0) * .055)); transition: transform .9s cubic-bezier(.16,1,.3,1);" />
+          <div data-scrim="1" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(9,11,13,.80) 0%, rgba(9,11,13,.34) 40%, rgba(9,11,13,0) 70%); opacity: var(--h, 0); transition: opacity .55s cubic-bezier(.16,1,.3,1);"></div>
+          <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 34px; color: #fff; transform: translateY(calc((1 - var(--h, 0)) * 18px)); opacity: var(--h, 0); transition: transform .6s cubic-bezier(.16,1,.3,1), opacity .5s cubic-bezier(.16,1,.3,1);">
+            <div data-card-tags="1" style="display: flex; gap: 8px; flex-wrap: wrap;">
+              <sc-for list="{{ b.tags }}" as="t" hint-placeholder-count="2">
+                <span style="font-family: var(--font-body); font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; padding: 5px 12px; border-radius: 100px; border: 1px solid rgba(255,255,255,.34); color: rgba(255,255,255,.9);">{{ t }}</span>
+              </sc-for>
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: 1.55rem; margin-top: 16px; letter-spacing: var(--tracking-tight);">{{ b.title }}</h3>
+            <p data-card-desc="1" style="font-family: var(--font-body); font-size: .84rem; line-height: 1.6; color: rgba(255,255,255,.82); margin-top: 8px; max-width: 46ch;">{{ b.oneliner }}</p>
+            <div data-card-meta="1" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 18px; font-family: var(--font-body); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.66);">
+              <span>{{ b.partner }}</span>
+              <strong style="color: #fff;">{{ b.year }}</strong>
+            </div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+
+    <div data-railbar="1" style="display: flex; align-items: center; gap: 12px; margin-top: 26px;">
+      <div style="position: relative; flex: 1; height: 2px; border-radius: 100px; background: var(--border-default); overflow: hidden;">
+        <span data-railbar-fill="1" style="position: absolute; top: 0; left: 0; height: 100%; width: 40%; border-radius: 100px; background: var(--accent); transform: translateX(0);"></span>
+      </div>
+      <span data-railbar-dot="1" style="width: 6px; height: 6px; border-radius: 50%; flex: none; background: var(--accent-pale); transition: background .3s ease;"></span>
+    </div>
+  </div>
+
+  <div id="branding" data-worksection="1" style="margin-top: 116px;">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px);">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SectionHeader" eyebrow="Selected Work" title="Branding" description="One brief for an import venture, two directions explored, the parent brand that endorses the winner, and a nail-care brand built on marble." hint-size="100%,auto"></x-import>
+    </div>
+    <div data-stagger="1" data-rail="cards2" style="display: flex; gap: 28px; margin: 38px calc(var(--container-pad) * -1) 0; padding: 6px var(--container-pad) 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: var(--container-pad); overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch;">
+      <sc-for list="{{ branding }}" as="s" hint-placeholder-count="3">
+        <div data-reveal="1" data-card="1" onClick="{{ s.onOpen }}" style-hover="--h: 1" style="opacity: 0; transform: translateY(24px) scale(.92); flex: 0 0 calc((100% - 28px) / 2); scroll-snap-align: start; position: relative; border-radius: 28px; overflow: hidden; background: var(--surface-alt); aspect-ratio: 16 / 10;">
+          <img src="{{ s.cover }}" alt="{{ s.alt }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1 + var(--h, 0) * .055)); transition: transform .9s cubic-bezier(.16,1,.3,1);" />
+          <div data-scrim="1" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(9,11,13,.80) 0%, rgba(9,11,13,.34) 40%, rgba(9,11,13,0) 70%); opacity: var(--h, 0); transition: opacity .55s cubic-bezier(.16,1,.3,1);"></div>
+          <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 34px; color: #fff; transform: translateY(calc((1 - var(--h, 0)) * 18px)); opacity: var(--h, 0); transition: transform .6s cubic-bezier(.16,1,.3,1), opacity .5s cubic-bezier(.16,1,.3,1);">
+            <div data-card-tags="1" style="display: flex; gap: 8px; flex-wrap: wrap;">
+              <sc-for list="{{ s.tags }}" as="t" hint-placeholder-count="2">
+                <span style="font-family: var(--font-body); font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; padding: 5px 12px; border-radius: 100px; border: 1px solid rgba(255,255,255,.34); color: rgba(255,255,255,.9);">{{ t }}</span>
+              </sc-for>
+            </div>
+            <h3 style="font-family: var(--font-display); font-size: 1.55rem; margin-top: 16px; letter-spacing: var(--tracking-tight);">{{ s.title }}</h3>
+            <p data-card-desc="1" style="font-family: var(--font-body); font-size: .84rem; line-height: 1.6; color: rgba(255,255,255,.82); margin-top: 8px; max-width: 46ch;">{{ s.oneliner }}</p>
+            <div data-card-meta="1" style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-top: 18px; font-family: var(--font-body); font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.66);">
+              <span>{{ s.partner }}</span>
+              <strong style="color: #fff;">{{ s.detail }}</strong>
+            </div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+
+    <div data-railbar="1" style="display: flex; align-items: center; gap: 12px; margin-top: 26px;">
+      <div style="position: relative; flex: 1; height: 2px; border-radius: 100px; background: var(--border-default); overflow: hidden;">
+        <span data-railbar-fill="1" style="position: absolute; top: 0; left: 0; height: 100%; width: 40%; border-radius: 100px; background: var(--accent); transform: translateX(0);"></span>
+      </div>
+      <span data-railbar-dot="1" style="width: 6px; height: 6px; border-radius: 50%; flex: none; background: var(--accent-pale); transition: background .3s ease;"></span>
+    </div>
+  </div>
+
+  <div data-worksection="1" style="margin-top: 116px;">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px);">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SectionHeader" eyebrow="Also" title="Graphic Design" description="Communication and identity work from an Erasmus exchange at the Academy of Fine Arts, Gdańsk." hint-size="100%,auto"></x-import>
+    </div>
+    <div data-stagger="1" data-rail="cards3" style="display: flex; gap: 22px; margin: 38px calc(var(--container-pad) * -1) 0; padding: 6px var(--container-pad) 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: var(--container-pad); overscroll-behavior-x: contain; -webkit-overflow-scrolling: touch;">
+      <sc-for list="{{ graphics }}" as="g" hint-placeholder-count="6">
+        <div data-reveal="1" data-card="1" onClick="{{ g.onOpen }}" style-hover="--h: 1" style="opacity: 0; transform: translateY(24px) scale(.92); flex: 0 0 calc((100% - 44px) / 3); scroll-snap-align: start; position: relative; border-radius: 18px; overflow: hidden; background: var(--surface-alt); aspect-ratio: 4 / 5;">
+          <img src="{{ g.cover }}" alt="{{ g.alt }}" data-fit="{{ g.fit }}" data-pos="{{ g.pos }}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(calc(1 + var(--h, 0) * .045)); transition: transform .9s cubic-bezier(.16,1,.3,1);" />
+          <div data-scrim="1" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(9,11,13,.82) 0%, rgba(9,11,13,.30) 46%, rgba(9,11,13,0) 74%); opacity: var(--h, 0); transition: opacity .55s cubic-bezier(.16,1,.3,1);"></div>
+          <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 24px; color: #fff; transform: translateY(calc((1 - var(--h, 0)) * 16px)); opacity: var(--h, 0); transition: transform .6s cubic-bezier(.16,1,.3,1), opacity .5s cubic-bezier(.16,1,.3,1);">
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; letter-spacing: var(--tracking-tight);">{{ g.title }}</h3>
+            <p data-card-desc="1" style="font-family: var(--font-body); font-size: .78rem; line-height: 1.55; color: rgba(255,255,255,.82); margin-top: 7px;">{{ g.description }}</p>
+            <div data-card-meta="1" style="margin-top: 14px; font-family: var(--font-body); font-size: .6rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.62);">{{ g.meta }}</div>
+          </div>
+        </div>
+      </sc-for>
+    </div>
+    <div data-railbar="1" style="display: flex; align-items: center; gap: 12px; margin-top: 26px;">
+      <div style="position: relative; flex: 1; height: 2px; border-radius: 100px; background: var(--border-default); overflow: hidden;">
+        <span data-railbar-fill="1" style="position: absolute; top: 0; left: 0; height: 100%; width: 40%; border-radius: 100px; background: var(--accent); transform: translateX(0);"></span>
+      </div>
+      <span data-railbar-dot="1" style="width: 6px; height: 6px; border-radius: 50%; flex: none; background: var(--accent-pale); transition: background .3s ease;"></span>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: var(--surface-alt); border-radius: 28px; padding: 56px; display: flex; justify-content: space-between; align-items: center; gap: 40px; flex-wrap: wrap;">
+      <div style="max-width: 56ch;">
+        <div class="section-label">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>
+          Background
+        </div>
+        <h2 style="font-size: var(--size-h2); margin-top: 10px;">Industrial Designer, MA candidate in Innovation Design Management</h2>
+        <p style="color: var(--text-meta); margin-top: 14px; font-size: 1rem; line-height: 1.7;">Education, experience and the tools I work with, in one place.</p>
+      </div>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Button" variant="primary" href="about.html" hint-size="auto,44px">About me →</x-import>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding: 112px 0;">
+  <div class="wrap" data-reveal="1" style="opacity: 0; transform: translateY(24px);">
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.ContactPanel" heading="Hi, it's Talya — let's talk." body="Open to product design, service design and innovation management opportunities." links="{{ contactLinks }}" hint-size="100%,auto"></x-import>
+  </div>
+</section>
+
+<footer style="padding: 40px 0 56px;">
+  <div class="wrap" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--text-meta); font-size: var(--size-caption); letter-spacing: var(--tracking-meta); text-transform: uppercase;">
+    <span>© 2026 Eylül Talya Yücel</span>
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 6 }}" hint-size="6px,6px"></x-import>
+    <span>Berlin · Ankara</span>
+  </div>
+</footer>
+
+</div>
+
+<sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Lightbox" open="{{ true }}" images="{{ lbImages }}" title="{{ lbTitle }}" index="{{ lbIndex }}" on-index-change="{{ onIndexChange }}" on-close="{{ onClose }}" hint-size="100%,100%"></x-import>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>const Component = window.__pageLogic(DCLogic, React);</script>
+</body>
+</html>

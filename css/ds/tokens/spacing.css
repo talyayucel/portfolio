@@ -1,0 +1,15 @@
+:root{
+  --space-section-y:112px;
+  --space-section-y-mobile:76px;
+  --gap-project-grid:28px;
+  --gap-graphic-grid:22px;
+  --container-max:1180px;
+  --container-pad:32px;
+  --container-pad-mobile:22px;
+  --space-xs:6px;
+  --space-sm:10px;
+  --space-md:18px;
+  --space-lg:28px;
+  --space-xl:44px;
+  --space-2xl:56px;
+}

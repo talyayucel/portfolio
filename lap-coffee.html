@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAP Coffee — Strategy & Business Design</title>
+<script src="js/support.js"></script>
+<script src="js/lap-coffee.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="css/ds/tokens/fonts.css">
+  <link rel="stylesheet" href="css/ds/tokens/colors.css">
+  <link rel="stylesheet" href="css/ds/tokens/typography.css">
+  <link rel="stylesheet" href="css/ds/tokens/spacing.css">
+  <link rel="stylesheet" href="css/ds/tokens/radius.css">
+  <link rel="stylesheet" href="css/ds/tokens/shadow.css">
+  <link rel="stylesheet" href="css/ds/tokens/motion.css">
+  <link rel="stylesheet" href="css/ds/base.css">
+  <link rel="stylesheet" href="css/ds/components.css">
+  <link rel="stylesheet" href="css/ds/styles.css">
+  <script src="js/ds-bundle.js"></script>
+  <link rel="stylesheet" href="css/responsive.css">
+</helmet>
+
+<div class="wrap" style="padding: 28px var(--container-pad); display: flex; justify-content: space-between; align-items: center;">
+  <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 8px;">
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 9 }}" hint-size="9px,9px"></x-import>
+    Talya Yücel
+  </a>
+  <div style="display: flex; align-items: center; gap: 28px;">
+    <a href="index.html#strategy" style="font-size: .92rem; font-weight: 500; color: var(--text-body);">← Back to work</a>
+    <a href="about.html" style="font-size: .92rem; font-weight: 500; color: var(--text-body);">About</a>
+  </div>
+</div>
+
+<div class="wrap" style="display: flex; gap: 8px; flex-wrap: wrap; padding-bottom: 8px;">
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Tag" hint-size="auto,30px">Brand Strategy</x-import>
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Tag" hint-size="auto,30px">Consumer Research</x-import>
+</div>
+
+<section data-grid="hero" class="wrap" style="padding: 24px var(--container-pad) 56px; display: grid; grid-template-columns: 1.02fr .98fr; gap: 56px; align-items: center;">
+  <div>
+    <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Brand Strategy · Consultancy Analysis
+    </div>
+    <h1 style="font-family: var(--font-display); font-size: clamp(2.3rem,5.2vw,4rem); font-weight: 700; color: var(--text-heading); line-height: 1.06; margin-top: 18px;">A Cappuccino War in Berlin</h1>
+    <p style="max-width: 48ch; font-size: 1.1rem; line-height: 1.75; color: var(--text-body); margin-top: 22px;">A brand strategy analysis of LAP Coffee — Berlin's cheapest cappuccino and its collision with the city it's expanding into.</p>
+    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px;">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Market Position</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Brand Health</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Legitimacy</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Rebrand</x-import>
+    </div>
+  </div>
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-soft);">
+    <img src="assets/strategy/lap/01-cover.jpg" alt="A Cappuccino War in Berlin — title slide" style="width: 100%; aspect-ratio: 21/9; object-fit: cover; display: block;" />
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom: 72px;">
+  <div data-grid="stats" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding: 26px 0; border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);">
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Role</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">Brand Strategy &amp; Consumer Research</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Client</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">Academic — LAP Coffee, a real Berlin chain</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Team</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">5</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Course</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">Innovation Design Management</div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom: 96px;">
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 34px 36px;">
+      <div style="font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">The brief</div>
+      <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body);">LAP Coffee is a young Berlin chain (founded 2023 by Ralph Hage) built on a <strong>"Life Among People"</strong> concept — tiny to-go shops in high-footfall spots, a short menu, and semi-automated machines that keep a cappuccino at <strong>~€2.50</strong> using beans roasted locally by 19grams. Our brief was to analyze its market position and brand health as it scales.</p>
+    </div>
+    <div style="background: var(--accent-tint); border-radius: 18px; padding: 34px 36px;">
+      <div style="font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">The context</div>
+      <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--accent-strong);">What started as a well-loved value play has become a lightning rod. As LAP expanded across <strong>15+ Berlin locations</strong>, it triggered accusations of "chainification," gentrification, and profit-driven scaling disguised as community language — escalating to <strong>coordinated paint attacks</strong> on every Berlin branch.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); max-width: 62ch; margin: 0 auto; text-align: center;">
+      <div style="display: inline-flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Problem Statement
+      </div>
+      <p style="margin-top: 24px; font-family: var(--font-body); font-size: clamp(1.1rem,2.1vw,1.4rem); line-height: 1.65; color: var(--text-heading); font-weight: 300;">“LAP Coffee delivers a compelling daily utility — fast, low-cost, good-enough coffee for digitally native, price-sensitive urban drinkers. But its rapid micro-unit expansion triggered a legitimacy gap: many locals read the brand as a chain that extracts value rather than one that adds it. The challenge is to rebuild trust and social permission to grow.”</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Market Context
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">The largest coffee market in Europe</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">A market big enough to support a price-led challenger — and dense enough that expansion is visible on every corner.</p>
+  </div>
+
+  <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;">
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--accent); line-height: 1;">20–25%</div>
+      <p style="margin-top: 14px; font-size: .95rem; line-height: 1.7; color: var(--text-body);">of all EU coffee consumption happens in Germany — the largest national market in Europe.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--accent); line-height: 1;">~30%</div>
+      <p style="margin-top: 14px; font-size: .95rem; line-height: 1.7; color: var(--text-body);">of global coffee consumption sits in Europe.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Consumer segments</div>
+      <p style="margin-top: 14px; font-size: .95rem; line-height: 1.8; color: var(--text-body);"><strong>Urban Budget Drinkers</strong> — LAP's core<br />Conscious Premium Explorers<br />Traditional Loyalists</p>
+    </div>
+  </div>
+
+  <figure data-reveal="1" onClick="{{ openMap }}" style="opacity: 0; transform: translateY(24px); margin: 32px 0 0; cursor: pointer; background: #fff; border: 1px solid var(--border-default); border-radius: 18px; overflow: hidden; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+    <img src="assets/strategy/lap/02-berlin-map.jpg" alt="Map of 15+ LAP Coffee locations across Berlin" loading="lazy" style="width: 100%; height: auto; display: block;" />
+    <figcaption style="padding: 14px 18px 16px; font-size: .82rem; line-height: 1.5; color: var(--text-meta);">15+ Berlin locations mapped — the density driving both the growth and the backlash.</figcaption>
+  </figure>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Competitive Landscape
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Four chains on the same corner</h2>
+      </div>
+      <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">LAP competes less with specialty cafés than with everyone selling functional coffee to people in a hurry.</p>
+    </div>
+
+    <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px;">
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 34px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: var(--text-heading);">McCafé</h3>
+        <p style="margin-top: 10px; font-size: .95rem; line-height: 1.7; color: var(--text-body);">The McDonald's footprint, priced for commuters and aimed at the same everyday coffee mission.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 34px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: var(--text-heading);">Tchibo</h3>
+        <p style="margin-top: 10px; font-size: .95rem; line-height: 1.7; color: var(--text-body);">Mainstream and price-conscious, with huge reach across shopping streets and malls.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 34px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: var(--text-heading);">BackWerk</h3>
+        <p style="margin-top: 10px; font-size: .95rem; line-height: 1.7; color: var(--text-body);">Self-service bakery chain that owns the morning grab-and-go slot, coffee always tied to a snack.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 34px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: var(--text-heading);">Caffee Fellows</h3>
+        <p style="margin-top: 10px; font-size: .95rem; line-height: 1.7; color: var(--text-body);">Germany's largest dedicated coffeehouse chain — more sit-down, and a higher price point.</p>
+      </div>
+    </div>
+
+    <figure data-reveal="1" onClick="{{ openCompetitors }}" style="opacity: 0; transform: translateY(24px); margin: 0; cursor: pointer; background: #fff; border: 1px solid var(--border-default); border-radius: 18px; overflow: hidden; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/strategy/lap/03-competitors.jpg" alt="Competitor slide — McCafé, Tchibo, BackWerk, Caffee Fellows" loading="lazy" style="width: 100%; height: auto; display: block;" />
+      <figcaption style="padding: 14px 18px 16px; font-size: .82rem; line-height: 1.5; color: var(--text-meta);">Competitive set from the analysis deck.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Analysis
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">SWOT</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">The sharpest points from each quadrant — the full matrix sits in the slide below.</p>
+  </div>
+
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px;">
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Strengths</div>
+      <p style="margin-top: 14px; font-size: .98rem; line-height: 1.8; color: var(--text-body);">Clear <strong>price leadership</strong> makes coffee a daily habit, not a treat. Local <strong>19grams</strong> roasting gives a credible quality halo.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Weaknesses</div>
+      <p style="margin-top: 14px; font-size: .98rem; line-height: 1.8; color: var(--text-body);"><strong>Deal-driven loyalty</strong> is fragile — users love the price and speed, not the brand. There's no real "stay" experience.</p>
+    </div>
+    <div style="background: var(--accent-tint); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Opportunities</div>
+      <p style="margin-top: 14px; font-size: .98rem; line-height: 1.8; color: var(--accent-strong);">Own the <strong>commuter mission</strong>; local collaborations could deepen community presence.</p>
+    </div>
+    <div style="background: var(--accent-tint); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Threats</div>
+      <p style="margin-top: 14px; font-size: .98rem; line-height: 1.8; color: var(--accent-strong);">"Soulless chain" backlash and vandalism; rising input costs could break the value promise entirely.</p>
+    </div>
+  </div>
+
+  <figure data-reveal="1" onClick="{{ openSwot }}" style="opacity: 0; transform: translateY(24px); margin: 0; cursor: pointer; background: #fff; border: 1px solid var(--border-default); border-radius: 18px; overflow: hidden; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+    <img src="assets/strategy/lap/04-swot.jpg" alt="Full SWOT matrix slide" loading="lazy" style="width: 100%; height: auto; display: block;" />
+    <figcaption style="padding: 14px 18px 16px; font-size: .82rem; line-height: 1.5; color: var(--text-meta);">The full SWOT matrix as presented.</figcaption>
+  </figure>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 48px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Our Response
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Rebrand Exploration</h2>
+      </div>
+      <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">The design half of the project: a warmer identity that could still run at LAP's operational speed.</p>
+    </div>
+
+    <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin-bottom: 72px;">
+      <div style="order: 1; border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default);">
+        <img src="assets/strategy/lap/05-logo-exploration.jpg" alt="Initial logo proposal — LAP and Kiez naming directions" loading="lazy" style="width: 100%; display: block;" />
+      </div>
+      <div style="order: 2;">
+        <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">01</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; color: var(--text-heading); margin-top: 14px;">Logo exploration</h3>
+        <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body); max-width: 44ch;">Early direction work explored multiple names and visual styles, including a <strong>"Kiez"</strong> (neighborhood) naming direction that leaned into local belonging rather than the imported "LAP" name.</p>
+      </div>
+    </div>
+
+    <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin-bottom: 72px;">
+      <div style="order: 2; border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default);">
+        <img src="assets/strategy/lap/06-mascot-pigeon.jpg" alt="Pigeon mascot proposal and variations" loading="lazy" style="width: 100%; display: block;" />
+      </div>
+      <div style="order: 1;">
+        <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">02</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; color: var(--text-heading); margin-top: 14px;">The mascot — "Pigeon"</h3>
+        <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body); max-width: 44ch;">A proposed mascot to build emotional connection and humor into a brand currently read as cold and industrial — <strong>Berlin's most recognizable, unglamorous local bird</strong>, reclaimed with affection.</p>
+      </div>
+    </div>
+
+    <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin-bottom: 72px;">
+      <div style="order: 1; display: grid; gap: 18px;">
+        <div style="border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default);">
+          <img src="assets/strategy/lap/07-mockup-space.jpg" alt="Storefront mockups for the rebranded LAP" loading="lazy" style="width: 100%; display: block;" />
+        </div>
+        <div style="border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default);">
+          <img src="assets/strategy/lap/08-mockup-cups.jpg" alt="Cup mockups for the rebranded LAP" loading="lazy" style="width: 100%; display: block;" />
+        </div>
+      </div>
+      <div style="order: 2;">
+        <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">03</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; color: var(--text-heading); margin-top: 14px;">Applications</h3>
+        <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body); max-width: 44ch;">Storefront and cup mockups exploring how a warmer identity could still work at <strong>LAP's operational speed</strong> — neighborhood noticeboards, chalk signage, and a shop that reads as part of the street.</p>
+      </div>
+    </div>
+
+    <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center;">
+      <div style="order: 2; border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default);">
+        <img src="assets/strategy/lap/09-mockup-reusable-cups.jpg" alt="Collapsible reusable cup concept" loading="lazy" style="width: 100%; display: block;" />
+      </div>
+      <div style="order: 1;">
+        <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">04</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; color: var(--text-heading); margin-top: 14px;">Reusable cup system</h3>
+        <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body); max-width: 44ch;">A <strong>collapsible reusable cup</strong> concept directly addressing the sustainability weakness and Germany's <strong>Mehrwegangebotspflicht</strong> (reusable-option law) that the current disposable-only model struggles with.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Full Case Study
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">All Slides</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Every slide from the presentation — click to browse.</p>
+  </div>
+
+  <div data-grid="stats" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+    <sc-for list="{{ thumbs }}" as="t" hint-placeholder-count="9">
+      <button type="button" onClick="{{ t.onOpen }}" style="position: relative; padding: 0; border: 1px solid var(--border-default); background: #fff; border-radius: 18px; overflow: hidden; cursor: pointer; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+        <img src="{{ t.src }}" alt="Case study slide" loading="lazy" style="width: 100%; height: auto; display: block;" />
+        <span style="position: absolute; right: 10px; bottom: 10px; padding: 4px 10px; border-radius: 100px; background: rgba(18,74,104,.78); backdrop-filter: blur(4px); color: #fff; font-size: .68rem; letter-spacing: .04em;">{{ t.label }}</span>
+      </button>
+    </sc-for>
+  </div>
+
+  <div data-grid="stats" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border-default);">
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Course</div>
+      <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Innovation Design Management</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Type</div>
+      <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Team academic project</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Team</div>
+      <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Ceren Kılıç, Yasemin Kaplan, Talya Yücel, Ernesto, Alejandro Velo</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Method</div>
+      <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Research conducted via team Miro workspace</div>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 72px 0;">
+  <div data-grid="two" class="wrap" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+    <a href="index.html#strategy" style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 32px; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">← Back</div>
+      <div style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.8rem); font-weight: 700; color: var(--text-heading); margin-top: 8px;">All work</div>
+    </a>
+    <a href="nourish.html" style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 32px; text-align: right; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Next →</div>
+      <div style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.8rem); font-weight: 700; color: var(--text-heading); margin-top: 8px;">Nourish</div>
+    </a>
+  </div>
+</section>
+
+<footer style="padding: 48px 0 64px;">
+  <div class="wrap" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--text-meta); font-size: var(--size-caption); letter-spacing: var(--tracking-meta); text-transform: uppercase; text-align: center;">
+    <span>© 2026 Eylül Talya Yücel</span>
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 6 }}" hint-size="6px,6px"></x-import>
+    <span>Industrial Design · Innovation Design Management</span>
+  </div>
+</footer>
+
+<sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Lightbox" open="{{ true }}" images="{{ lbImages }}" title="{{ lbTitle }}" index="{{ lbIndex }}" on-index-change="{{ onIndexChange }}" on-close="{{ onClose }}" hint-size="100%,100%"></x-import>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>const Component = window.__pageLogic(DCLogic, React);</script>
+</body>
+</html>

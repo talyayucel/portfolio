@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Good Plastic — Strategy & Business Design</title>
+<script src="js/support.js"></script>
+<script src="js/good-plastic.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="css/ds/tokens/fonts.css">
+  <link rel="stylesheet" href="css/ds/tokens/colors.css">
+  <link rel="stylesheet" href="css/ds/tokens/typography.css">
+  <link rel="stylesheet" href="css/ds/tokens/spacing.css">
+  <link rel="stylesheet" href="css/ds/tokens/radius.css">
+  <link rel="stylesheet" href="css/ds/tokens/shadow.css">
+  <link rel="stylesheet" href="css/ds/tokens/motion.css">
+  <link rel="stylesheet" href="css/ds/base.css">
+  <link rel="stylesheet" href="css/ds/components.css">
+  <link rel="stylesheet" href="css/ds/styles.css">
+  <script src="js/ds-bundle.js"></script>
+  <link rel="stylesheet" href="css/responsive.css">
+</helmet>
+
+<div class="wrap" style="padding: 28px var(--container-pad); display: flex; justify-content: space-between; align-items: center;">
+  <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 8px;">
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 9 }}" hint-size="9px,9px"></x-import>
+    Talya Yücel
+  </a>
+  <div style="display: flex; align-items: center; gap: 28px;">
+    <a href="index.html#strategy" style="font-size: .92rem; font-weight: 500; color: var(--text-body);">← Back to work</a>
+    <a href="about.html" style="font-size: .92rem; font-weight: 500; color: var(--text-body);">About</a>
+  </div>
+</div>
+
+<div class="wrap" style="display: flex; gap: 8px; flex-wrap: wrap; padding-bottom: 8px;">
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Tag" hint-size="auto,30px">Product Strategy</x-import>
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Tag" hint-size="auto,30px">Circular Systems</x-import>
+</div>
+
+<section data-grid="hero" class="wrap" style="padding: 24px var(--container-pad) 56px; display: grid; grid-template-columns: 1.02fr .98fr; gap: 56px; align-items: center;">
+  <div>
+    <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Product Strategy · Semester Project
+    </div>
+    <h1 style="font-family: var(--font-display); font-size: clamp(2.2rem,5vw,3.7rem); font-weight: 700; color: var(--text-heading); line-height: 1.06; margin-top: 18px;">The Good Plastic Company</h1>
+    <p style="max-width: 50ch; font-size: 1.1rem; line-height: 1.75; color: var(--text-body); margin-top: 22px;">A product strategy for turning invisible recycling into visible, credited contribution.</p>
+    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px;">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Company analysis</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Market &amp; SWOT</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Polygood app</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">System map</x-import>
+    </div>
+  </div>
+  <div data-reveal="1" onClick="{{ openPanels }}" style="opacity: 0; transform: translateY(24px); border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-soft); cursor: pointer;">
+    <img src="assets/strategy/good-plastic/panels-hero.png" alt="Recycled polystyrene panels in colour" style="width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block;" />
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom: 72px;">
+  <div data-grid="stats" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding: 26px 0; border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);">
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Team</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">Eylül Talya Yücel, Kruta Surati, Ernesto Sanchez, Kruthiga Santhanam, Ishika Jangir</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Course</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">Product Strategy, M.A. Innovation Design Management (IDM 25/26)</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Instructors</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">Arnav Bhatnagar, Martina Skender</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Date</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;"><strong>22.01.2025</strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom: 96px;">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>About the Company
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">An R&amp;D operation between waste and product</h2>
+    </div>
+  </div>
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start;">
+    <div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 28px; padding: 36px 40px;">
+        <p style="font-size: 1.02rem; line-height: 1.8; color: var(--text-body);">The Good Plastic Company is an Amsterdam-based, mission-driven organization founded in 2018 that repurposes plastic waste into sustainable, high-quality surface materials. It acts as an “R&amp;D operation” — the critical link between recycling centers that clean and shred waste, and the corporations that manufacture and sell finished products.</p>
+        <div style="margin-top: 24px; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Certifications</div>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px;">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Cradle to Cradle</x-import>
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">ISO 9001</x-import>
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">ISO 45001</x-import>
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">ISO 14001</x-import>
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">VOC A+</x-import>
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Environmental Product Declaration</x-import>
+        </div>
+      </div>
+      <div style="background: var(--surface-alt); border-radius: 28px; padding: 32px 40px; margin-top: 20px;">
+        <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Client brands</div>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 16px; font-family: var(--font-display); font-size: 1rem; font-weight: 600; color: var(--text-heading);">
+          <span>Coach</span>
+          <span>Nike</span>
+          <span>McDonald's</span>
+          <span>L'Oréal</span>
+          <span>Mercedes-Benz</span>
+          <span>Adidas</span>
+          <span>Lush</span>
+          <span>Karl Lagerfeld</span>
+          <span>BMW</span>
+        </div>
+      </div>
+    </div>
+    <figure onClick="{{ openAbout }}" style="margin: 0; cursor: pointer; border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default); background: #fff; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/strategy/good-plastic/deck-03.jpg" alt="Recycled surface material close-ups" loading="lazy" style="width: 100%; height: auto; display: block;" />
+      <figcaption style="padding: 14px 18px 16px; font-size: .82rem; line-height: 1.5; color: var(--text-meta);">Surface material made from post-consumer polystyrene.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Market Analysis
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Recycled material moved from niche to expected</h2>
+      </div>
+      <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">The plastic industry is projected to exceed $560B by 2026, expanding toward $830B by 2034 at a 5% CAGR. Sustainability regulation in Europe has pushed recycled material from niche to expected.</p>
+    </div>
+
+    <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+        <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--accent); line-height: 1;">963B</div>
+        <div style="margin-top: 10px; font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Global plastic market, 2025</div>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+        <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--accent); line-height: 1;">1,361B</div>
+        <div style="margin-top: 10px; font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Projected, 2035</div>
+      </div>
+      <div style="background: var(--accent-tint); border-radius: 18px; padding: 32px 34px;">
+        <div style="font-family: var(--font-display); font-size: 2.4rem; font-weight: 700; color: var(--accent-strong); line-height: 1;">4.4%</div>
+        <div style="margin-top: 10px; font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">CAGR — driven by packaging, automotive, construction</div>
+      </div>
+    </div>
+
+    <div data-grid="four" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 24px;">
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 30px;">
+        <div style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">01</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Start-Up</h3>
+        <div style="margin-top: 6px; font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">2018–2019</div>
+        <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">First facility in Amsterdam, €50k–150k estimated revenue.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 30px;">
+        <div style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">02</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Growth</h3>
+        <div style="margin-top: 6px; font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">2020–2021</div>
+        <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">Relocated to Ukraine, Vesna Capital investment, €350k–800k.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 30px;">
+        <div style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">03</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Acceleration</h3>
+        <div style="margin-top: 6px; font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">2022–2023</div>
+        <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">60+ employees, €2.1M.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 30px;">
+        <div style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">04</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Market Expansion</h3>
+        <div style="margin-top: 6px; font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">2024–2025</div>
+        <p style="margin-top: 10px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">76+ employees, 400+ global clients, North America expansion, €3.7M.</p>
+      </div>
+    </div>
+
+    <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px;">
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 34px;">
+        <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Direct competitors</div>
+        <p style="margin-top: 12px; font-size: 1rem; line-height: 1.8; color: var(--text-body);">Manplas, ECIB, Polivas.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 34px;">
+        <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Indirect competitors</div>
+        <p style="margin-top: 12px; font-size: 1rem; line-height: 1.8; color: var(--text-body);">BASF SE, Dow Inc., ExxonMobil Chemical, LyondellBasell.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>SWOT
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Certificates are the moat; storytelling is the gap</h2>
+    </div>
+  </div>
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Strengths</div>
+      <p style="margin-top: 14px; font-size: .98rem; line-height: 1.8; color: var(--text-body);">Cradle to Cradle and EPD certificates differentiate from greenwashing competitors; traceability and transparency counter regulatory uncertainty; global partnerships buffer supply chain disruption; design-driven brand identity.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Weaknesses</div>
+      <p style="margin-top: 14px; font-size: .98rem; line-height: 1.8; color: var(--text-body);">Supply chain resilience needs investment; brand storytelling needs strengthening to avoid being overshadowed by larger competitors.</p>
+    </div>
+    <div style="background: var(--accent-tint); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Opportunities</div>
+      <p style="margin-top: 14px; font-size: .98rem; line-height: 1.8; color: var(--accent-strong);">Certificates can win large ESG-driven contracts with retailers, architects, and construction firms; Polygood's aesthetic uniqueness has room in the sustainable interior design market.</p>
+    </div>
+    <div style="background: var(--surface-alt); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Threats</div>
+      <p style="margin-top: 14px; font-size: .98rem; line-height: 1.8; color: var(--text-body);">Category expansion pressure; government incentives shifting the competitive field; need to keep collaborating with designers and brands to stay differentiated.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Revenue Forecast
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Three scenarios from €3.7M</h2>
+      </div>
+      <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Base case follows the market's 4.4% CAGR. The 15% and 25% scenarios assume the participatory system lands and pulls new demand with it.</p>
+    </div>
+
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: #fff; border: 1px solid var(--border-default); border-radius: 28px; padding: 36px 40px;">
+      <div style="display: flex; gap: 28px; flex-wrap: wrap; margin-bottom: 24px;">
+        <sc-for list="{{ scenarios }}" as="s" hint-placeholder-count="3">
+          <div style="display: flex; align-items: center; gap: 8px; font-size: .84rem; color: var(--text-body);">
+            <span style="width: 10px; height: 10px; border-radius: 100px; background: {{ s.color }};"></span>{{ s.label }}
+          </div>
+        </sc-for>
+      </div>
+      {{ chart }}
+      <div style="overflow-x: auto; margin-top: 28px;">
+        <table style="width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 560px;">
+          <thead>
+            <tr>
+              <th style="text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border-default); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta); font-weight: 600;">Scenario</th>
+              <th style="text-align: right; padding: 12px 14px; border-bottom: 1px solid var(--border-default); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta); font-weight: 600;">2025</th>
+              <th style="text-align: right; padding: 12px 14px; border-bottom: 1px solid var(--border-default); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta); font-weight: 600;">2026</th>
+              <th style="text-align: right; padding: 12px 14px; border-bottom: 1px solid var(--border-default); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta); font-weight: 600;">2027</th>
+              <th style="text-align: right; padding: 12px 14px; border-bottom: 1px solid var(--border-default); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta); font-weight: 600;">2028</th>
+              <th style="text-align: right; padding: 12px 14px; border-bottom: 1px solid var(--border-default); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta); font-weight: 600;">2029</th>
+              <th style="text-align: right; padding: 12px 14px; border-bottom: 1px solid var(--border-default); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta); font-weight: 600;">2030</th>
+            </tr>
+          </thead>
+          <tbody>
+            <sc-for list="{{ revenueRows }}" as="r" hint-placeholder-count="3">
+              <tr>
+                <td style="padding: 14px; border-bottom: 1px solid var(--border-default); font-weight: 600; color: var(--text-heading);">{{ r.label }}</td>
+                <td style="padding: 14px; border-bottom: 1px solid var(--border-default); text-align: right; color: var(--text-body);">{{ r.y0 }}</td>
+                <td style="padding: 14px; border-bottom: 1px solid var(--border-default); text-align: right; color: var(--text-body);">{{ r.y1 }}</td>
+                <td style="padding: 14px; border-bottom: 1px solid var(--border-default); text-align: right; color: var(--text-body);">{{ r.y2 }}</td>
+                <td style="padding: 14px; border-bottom: 1px solid var(--border-default); text-align: right; color: var(--text-body);">{{ r.y3 }}</td>
+                <td style="padding: 14px; border-bottom: 1px solid var(--border-default); text-align: right; color: var(--text-body);">{{ r.y4 }}</td>
+                <td style="padding: 14px; border-bottom: 1px solid var(--border-default); text-align: right; font-weight: 600; color: var(--text-heading);">{{ r.y5 }}</td>
+              </tr>
+            </sc-for>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Supply Chain
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Sourced across Europe, returned through Take-Back</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Using 100% recycled polystyrene sourced from across Europe, The Good Plastic Company creates premium architectural panels and closes the loop through its Take-Back Program.</p>
+  </div>
+
+  <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+      <div style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">01</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Source Material</h3>
+      <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">100% recycled polystyrene (PS) from post-consumer and post-industrial waste: electronics, CD cases, disposable cutlery, industrial tubing.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+      <div style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">02</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">The Suppliers</h3>
+      <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Large, established recycling centres across Europe handle large-scale collection, sorting, and shredding.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+      <div style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">03</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Verification</h3>
+      <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">A “Know Your Business” process, prioritizing suppliers with EuCertPlast certification to guarantee traceability and non-toxicity of the flakes and granules.</p>
+    </div>
+  </div>
+
+  <div data-grid="four" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 24px;">
+    <div style="background: var(--surface-alt); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Target audience</div>
+      <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Architecture &amp; Design industry: architects, builders, large global brands.</p>
+    </div>
+    <div style="background: var(--surface-alt); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Primary sectors</div>
+      <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Retail, hospitality, public sector, education.</p>
+    </div>
+    <div style="background: var(--surface-alt); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Official distributors</div>
+      <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">A distributor network for global market reach.</p>
+    </div>
+    <div style="background: var(--surface-alt); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Professional engagement</div>
+      <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Free samples to industry professionals, custom material and prefabrication services.</p>
+    </div>
+  </div>
+
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: .9fr 1.1fr; gap: 24px; margin-top: 24px; align-items: stretch;">
+    <figure onClick="{{ openTakeBack }}" style="margin: 0; cursor: pointer; border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default); background: #fff; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/strategy/good-plastic/deck-13.jpg" alt="Recovered panel offcuts awaiting re-recycling" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+    </figure>
+    <div style="background: var(--accent-tint); border-radius: 28px; padding: 36px 40px;">
+      <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">The Take-Back Program</div>
+      <h3 style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.7rem); font-weight: 700; color: var(--accent-strong); margin-top: 12px;">End-of-life recovery</h3>
+      <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--accent-strong);">The company works with strategic partners to recover panels for reuse or re-recycling, keeping them out of landfills.</p>
+    </div>
+  </div>
+
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: #fff; border: 1px solid var(--border-default); border-radius: 28px; padding: 36px 40px; margin-top: 24px;">
+    <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Product cycle</div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 20px;">
+      <sc-for list="{{ cycle }}" as="c" hint-placeholder-count="7">
+        <span style="display: inline-flex; align-items: center; gap: 10px;">
+          <span style="display: inline-block; padding: 12px 18px; border-radius: 100px; background: var(--surface-alt); font-size: .92rem; font-weight: 500; color: var(--text-heading);">{{ c.label }}</span>
+          <span style="color: var(--accent); font-size: 1rem;">{{ c.arrow }}</span>
+        </span>
+      </sc-for>
+      <span style="display: inline-block; padding: 12px 18px; border-radius: 100px; background: var(--accent-tint); font-size: .92rem; font-weight: 600; color: var(--accent-strong);">back to waste sourcing</span>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>The Strategic Gap
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Problem statement</h2>
+      </div>
+    </div>
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: #fff; border: 1px solid var(--border-default); border-radius: 28px; padding: clamp(36px,5vw,56px) clamp(32px,5vw,60px);">
+      <p style="font-family: var(--font-display); font-size: clamp(1.25rem,2.6vw,1.9rem); font-weight: 700; line-height: 1.32; color: var(--text-heading); max-width: 56ch;">Recycling today is invisible, abstract, and emotionally disconnected. People dispose of plastic without seeing its impact, while sustainable material companies remain distant from the public — limiting engagement, trust, and long-term behavioral change.</p>
+    </div>
+    <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px;">
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading);">Resource collection</h3>
+        <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">The Good Plastic Company needs plastic input.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading);">Public engagement</h3>
+        <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">The public needs meaningful, visible ways to participate.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading);">Conceptualization</h3>
+        <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Recycling today is invisible, abstract, and emotionally disconnected.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Value Proposition
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Making circularity visible, personal, and public</h2>
+    </div>
+  </div>
+
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1.05fr .95fr; gap: 24px; align-items: stretch;">
+    <div style="background: var(--accent-tint); border-radius: 28px; padding: clamp(32px,4vw,44px);">
+      <p style="font-family: var(--font-display); font-size: clamp(1.2rem,2.4vw,1.65rem); font-weight: 700; line-height: 1.34; color: var(--accent-strong);">We turn everyday plastic waste into visible, credited contributions to real-world architectural projects, transforming recycling into a meaningful public act.</p>
+      <p style="margin-top: 22px; font-size: .98rem; line-height: 1.8; color: var(--accent-strong);">We create circular architectural products and participatory systems that transform everyday plastic waste into meaningful, visible contributions to the built environment. By combining transparent material tracking and public-facing installations, we empower individuals, brands, and cities to actively shape sustainable spaces. Our approach turns recycling from an invisible act into a shared cultural experience — where waste becomes design, and contribution becomes identity.</p>
+    </div>
+    <figure onClick="{{ openValueProp }}" style="margin: 0; cursor: pointer; border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default); background: #fff; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/strategy/good-plastic/deck-17.jpg" alt="Coloured recycled panels arranged as a sculpture" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; display: block;" />
+    </figure>
+  </div>
+
+  <div data-grid="four" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 24px;">
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">For</div>
+      <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Environmentally conscious brands, cities, and citizens.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Who</div>
+      <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Want to create real, visible, and socially meaningful sustainability impact.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">We help by</div>
+      <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Combining transparent digital platforms and public installations that credit contributors.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Making</div>
+      <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Circularity visible, personal, and public.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>The Product
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Introducing Polygood</h2>
+      </div>
+      <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">A public circular engagement system, transforming plastic waste from “discarded matter” into intentional contribution.</p>
+    </div>
+
+    <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <div style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">01</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Use of AI</h3>
+        <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">AI-assisted waste tracking and data collection.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <div style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">02</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Accessibility</h3>
+        <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">A mobile app that visualizes contribution.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <div style="font-family: var(--font-display); font-size: 1.6rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">03</div>
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Decision</h3>
+        <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">A project-based allocation system where users choose how their plastic is used.</p>
+      </div>
+    </div>
+
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%); border-radius: 36px; padding: clamp(52px,8vw,104px) clamp(36px,6vw,80px); margin-top: 24px; position: relative; overflow: hidden;">
+      <span style="position: absolute; top: -150px; right: -120px; width: 440px; height: 440px; border-radius: 100px; background: rgba(255,255,255,.07);"></span>
+      <p style="position: relative; font-size: 1.02rem; line-height: 1.8; color: rgba(255,255,255,.78); max-width: 52ch;">But most importantly, a public recognition layer that turns waste into</p>
+      <p style="position: relative; margin-top: 18px; font-family: var(--font-display); font-size: clamp(2.4rem,7vw,5rem); font-weight: 700; line-height: 1.02; color: #fff;">authorship.</p>
+      <p style="position: relative; margin-top: 32px; font-size: 1rem; line-height: 1.8; color: rgba(255,255,255,.82); max-width: 62ch;">Recycled contributions become visible, credited elements of real public installations and finished products — not anonymous input into a supply chain.</p>
+    </div>
+
+    <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px;">
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading);">Builds meaning</h3>
+        <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Makes recycling daily, visible, and personal.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading);">Engages</h3>
+        <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Builds public awareness through participation, not campaigns.</p>
+      </div>
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 30px 32px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--text-heading);">Orchestrates</h3>
+        <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Positions The Good Plastic Company as a circular system orchestrator, not just a material supplier, through three parallel flows:</p>
+        <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 14px; font-size: .88rem; color: var(--accent);">
+          <span>plastic → production → installation</span>
+          <span>tracking → visualization → attribution</span>
+          <span>choice → visibility → recognition</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Business System Map
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Six actors, one closed loop</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">The public deposits at waste stations hosted by supermarkets; the app tracks and attributes; B2B partners fund and commission; completed installations return visibility to the public.</p>
+  </div>
+
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: #fff; border: 1px solid var(--border-default); border-radius: 28px; padding: clamp(28px,4vw,44px);">
+    {{ systemMap }}
+  </div>
+
+  <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px;">
+    <sc-for list="{{ actors }}" as="a" hint-placeholder-count="5">
+      <div style="background: var(--surface-alt); border-radius: 18px; padding: 28px 30px;">
+        <h3 style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--text-heading);">{{ a.name }}</h3>
+        <div style="margin-top: 16px; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Provides</div>
+        <p style="margin-top: 8px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">{{ a.provides }}</p>
+        <div style="margin-top: 16px; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Receives</div>
+        <p style="margin-top: 8px; font-size: .92rem; line-height: 1.7; color: var(--text-body);">{{ a.receives }}</p>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>User Journey
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">From deposit to credited name</h2>
+      </div>
+    </div>
+    <div data-grid="five" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px;">
+      <sc-for list="{{ journey }}" as="j" hint-placeholder-count="5">
+        <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 26px 24px; display: flex; flex-direction: column; gap: 12px;">
+          <span style="display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 100px; background: var(--accent-tint); color: var(--accent-strong); font-family: var(--font-display); font-size: .9rem; font-weight: 700;">{{ j.n }}</span>
+          <p style="font-size: .95rem; line-height: 1.7; color: var(--text-body);">{{ j.text }}</p>
+          <span style="margin-top: auto; font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">{{ j.flow }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Prototype
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">The app, working</h2>
+    </div>
+  </div>
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: .95fr 1.05fr; gap: 24px; align-items: center;">
+    <div>
+      <p style="font-size: 1.02rem; line-height: 1.8; color: var(--text-body);">A working prototype was built to demonstrate the core flow: a home dashboard showing personal impact — kg recycled, stores used, cities reached — and a receipt/QR scanning flow for logging deposits at partner stores (REWE, Edeka, Lidl, and other recycling points).</p>
+      <div style="margin-top: 26px;">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Button" variant="primary" href="https://lovable.dev/projects/2e7fc839-3201-46ef-a6f0-c993a98dae78" hint-size="auto,44px">Open the prototype</x-import>
+      </div>
+    </div>
+    <figure onClick="{{ openPrototype }}" style="margin: 0; cursor: pointer; border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default); background: #fff; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/strategy/good-plastic/deck-27.jpg" alt="Polygood app prototype — dashboard and receipt scanning" loading="lazy" style="width: 100%; height: auto; display: block;" />
+    </figure>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Competitive Landscape
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Nobody connects material to contributor</h2>
+      </div>
+    </div>
+
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); background: #fff; border: 1px solid var(--border-default); border-radius: 28px; padding: clamp(24px,3vw,36px); overflow-x: auto;">
+      <table style="width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 620px;">
+        <thead>
+          <tr>
+            <th style="text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border-default); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta); font-weight: 600;">Category</th>
+            <th style="text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border-default); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta); font-weight: 600;">Players</th>
+            <th style="text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border-default); font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta); font-weight: 600;">Gap</th>
+          </tr>
+        </thead>
+        <tbody>
+          <sc-for list="{{ competitors }}" as="c" hint-placeholder-count="3">
+            <tr>
+              <td style="padding: 16px 14px; border-bottom: 1px solid var(--border-default); font-weight: 600; color: var(--text-heading);">{{ c.cat }}</td>
+              <td style="padding: 16px 14px; border-bottom: 1px solid var(--border-default); color: var(--text-body);">{{ c.players }}</td>
+              <td style="padding: 16px 14px; border-bottom: 1px solid var(--border-default); color: var(--text-body);">{{ c.gap }}</td>
+            </tr>
+          </sc-for>
+        </tbody>
+      </table>
+    </div>
+
+    <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px;">
+      <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+        <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Identified market gap</div>
+        <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body);">No existing system connects physical recycled material with real locations, public participation data, and the individual contributor.</p>
+      </div>
+      <div style="background: var(--accent-tint); border-radius: 18px; padding: 32px 34px;">
+        <div style="font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Our position</div>
+        <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--accent-strong);">End-to-end circular traceability — connecting material flow, data flow, and public engagement in one system.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Growth &amp; Scaling
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Pilot, expand, then platform</h2>
+    </div>
+  </div>
+
+  <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Year 1</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Pilot &amp; Validation</h3>
+      <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Limited number of brand partners; qualitative and quantitative feedback loops; validating user adoption, plastic quality, and system accuracy.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Years 2–3</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Controlled Expansion</h3>
+      <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Onboarding additional FMCG and beauty partners; increased automation in data matching and sorting via AI; revenue via impact reporting and visibility.</p>
+    </div>
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 32px 34px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Years 4–5</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: var(--text-heading); margin-top: 12px;">Platform Scaling</h3>
+      <p style="margin-top: 12px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Cross-regional project tracking; platform becomes reusable across industries; AI enables forecasting, sorting optimization, and reporting.</p>
+    </div>
+  </div>
+
+  <div data-grid="three" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px;">
+    <div style="background: var(--surface-alt); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Entry locations</div>
+      <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Supermarkets (Aldi, REWE), urban public spaces.</p>
+    </div>
+    <div style="background: var(--surface-alt); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">First users</div>
+      <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Daily shoppers, sustainability-aware citizens.</p>
+    </div>
+    <div style="background: var(--surface-alt); border-radius: 18px; padding: 28px 30px;">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Discovery mechanism</div>
+      <p style="margin-top: 10px; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Existing recycling behavior plus QR-based onboarding.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+    <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+      <div>
+        <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+          <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Presentation Excerpt
+        </div>
+        <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">All Slides</h2>
+      </div>
+      <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Every slide from the thirty-two-slide deck — click to browse.</p>
+    </div>
+
+    <div data-grid="stats" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+      <sc-for list="{{ thumbs }}" as="t" hint-placeholder-count="8">
+        <button type="button" onClick="{{ t.onOpen }}" style="position: relative; padding: 0; border: 1px solid var(--border-default); background: #fff; border-radius: 18px; overflow: hidden; cursor: pointer; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+          <img src="{{ t.src }}" alt="Presentation slide" loading="lazy" style="width: 100%; height: auto; display: block;" />
+          <span style="position: absolute; right: 10px; bottom: 10px; padding: 4px 10px; border-radius: 100px; background: rgba(18,74,104,.78); backdrop-filter: blur(4px); color: #fff; font-size: .68rem; letter-spacing: .04em;">{{ t.label }}</span>
+        </button>
+      </sc-for>
+    </div>
+
+    <div data-grid="stats" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border-default);">
+      <div>
+        <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Team</div>
+        <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Eylül Talya Yücel, Kruta Surati, Ernesto Sanchez, Kruthiga Santhanam, Ishika Jangir</div>
+      </div>
+      <div>
+        <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Course</div>
+        <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Product Strategy</div>
+      </div>
+      <div>
+        <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Program</div>
+        <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">M.A. Innovation Design Management (IDM 25/26), University of Europe for Applied Sciences</div>
+      </div>
+      <div>
+        <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Instructors</div>
+        <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Arnav Bhatnagar, Martina Skender</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 72px var(--container-pad);">
+  <div data-grid="two" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+    <a href="civic-canvas.html" style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 32px; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">← Previous</div>
+      <div style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.8rem); font-weight: 700; color: var(--text-heading); margin-top: 8px;">The Civic Organization Canvas</div>
+    </a>
+    <a href="corporate-artisan.html" style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 32px; text-align: right; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Next →</div>
+      <div style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.8rem); font-weight: 700; color: var(--text-heading); margin-top: 8px;">Corporate Artisan Hub</div>
+    </a>
+  </div>
+</section>
+
+<footer style="padding: 48px 0 64px;">
+  <div class="wrap" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--text-meta); font-size: var(--size-caption); letter-spacing: var(--tracking-meta); text-transform: uppercase; text-align: center;">
+    <span>© 2026 Eylül Talya Yücel</span>
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 6 }}" hint-size="6px,6px"></x-import>
+    <span>Industrial Design · Innovation Design Management</span>
+  </div>
+</footer>
+
+<sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Lightbox" open="{{ true }}" images="{{ lbImages }}" title="{{ lbTitle }}" index="{{ lbIndex }}" on-index-change="{{ onIndexChange }}" on-close="{{ onClose }}" hint-size="100%,100%"></x-import>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>const Component = window.__pageLogic(DCLogic, React);</script>
+</body>
+</html>

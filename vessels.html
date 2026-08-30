@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vessels — Product Design</title>
+<script src="js/support.js"></script>
+<script src="js/vessels.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <link rel="stylesheet" href="css/ds/tokens/fonts.css">
+  <link rel="stylesheet" href="css/ds/tokens/colors.css">
+  <link rel="stylesheet" href="css/ds/tokens/typography.css">
+  <link rel="stylesheet" href="css/ds/tokens/spacing.css">
+  <link rel="stylesheet" href="css/ds/tokens/radius.css">
+  <link rel="stylesheet" href="css/ds/tokens/shadow.css">
+  <link rel="stylesheet" href="css/ds/tokens/motion.css">
+  <link rel="stylesheet" href="css/ds/base.css">
+  <link rel="stylesheet" href="css/ds/components.css">
+  <link rel="stylesheet" href="css/ds/styles.css">
+  <script src="js/ds-bundle.js"></script>
+  <link rel="stylesheet" href="css/responsive.css">
+</helmet>
+
+<div class="wrap" style="padding: 28px var(--container-pad); display: flex; justify-content: space-between; align-items: center;">
+  <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 8px;">
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 9 }}" hint-size="9px,9px"></x-import>
+    Talya Yücel
+  </a>
+  <div style="display: flex; align-items: center; gap: 28px;">
+    <a href="index.html#work" style="font-size: .92rem; font-weight: 500; color: var(--text-body);">← Back to work</a>
+    <a href="about.html" style="font-size: .92rem; font-weight: 500; color: var(--text-body);">About</a>
+  </div>
+</div>
+
+<div class="wrap" style="display: flex; gap: 8px; flex-wrap: wrap; padding-bottom: 8px;">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Tag" hint-size="auto,30px">UX/UI</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Tag" hint-size="auto,30px">Service Design</x-import>
+</div>
+
+<section data-grid="hero" class="wrap" style="padding: 24px var(--container-pad) 56px; display: grid; grid-template-columns: 1.02fr .98fr; gap: 56px; align-items: center;">
+  <div>
+    <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Product Design · 01
+      </div>
+    <h1 style="font-family: var(--font-display); font-size: clamp(2.8rem,6.6vw,5rem); font-weight: 700; color: var(--text-heading); line-height: 1.02; margin-top: 18px;">Vessels</h1>
+    <p style="max-width: 48ch; font-size: 1.1rem; line-height: 1.75; color: var(--text-body); margin-top: 22px;">A mobile app enabling users to explore and book available on-water vessels for tourism, water sports and events — across sea, lake and river areas.</p>
+    <div style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px;">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Accessibility</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Market Construction</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Sustainability</x-import>
+    </div>
+  </div>
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); border-radius: 28px; overflow: hidden; box-shadow: var(--shadow-soft);">
+    <img src="assets/vessels/product-hero.jpg" alt="Vessels app shown on three phone mockups" style="width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block;" />
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom: 72px;">
+  <div data-grid="stats" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding: 26px 0; border-top: 1px solid var(--border-default); border-bottom: 1px solid var(--border-default);">
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Role</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">UX/UI &amp; Service Design</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Advisor</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">Accenture</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Program</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">METU ID402 · Graduation Project</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Year</div>
+      <div style="margin-top: 8px; font-size: .95rem; font-weight: 500; color: var(--text-heading); line-height: 1.5;">2024</div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom: 96px;">
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+    <div style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 34px 36px;">
+      <div style="font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Problem</div>
+      <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body);">The <strong>water sports and water-based activity market</strong> is niche and largely <strong>inaccessible</strong>, remaining underdeveloped despite being one of the most environmentally friendly and healthy practices available.</p>
+    </div>
+    <div style="background: var(--accent-tint); border-radius: 18px; padding: 34px 36px;">
+      <div style="font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">Goal</div>
+      <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--accent-strong);">Digitalize the market and build a robust platform that contributes to <strong>local and national economies</strong>, giving users accessible ways to develop <strong>healthy, environmentally aware habits</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Discovery
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Research &amp; Ideation</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Benchmarking, user interviews and trend analysis (124 customers and 82 business owners surveyed) shaped two early product directions before the concept converged.</p>
+  </div>
+  <div data-grid="gallery" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px;">
+    <figure onClick="{{ r0 }}" style="margin: 0; cursor: pointer; background: #fff; border: 1px solid var(--border-default); border-radius: 18px; overflow: hidden; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/vessels/pg-07.jpg" alt="Research phase — benchmarking and user research" loading="lazy" style="width: 100%; height: auto; display: block;" />
+      <figcaption style="padding: 14px 18px 16px; font-size: .82rem; line-height: 1.5; color: var(--text-meta);">Research Phase — benchmarking &amp; user research</figcaption>
+    </figure>
+    <figure onClick="{{ r1 }}" style="margin: 0; cursor: pointer; background: #fff; border: 1px solid var(--border-default); border-radius: 18px; overflow: hidden; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/vessels/pg-08.jpg" alt="Ideation mind mapping" loading="lazy" style="width: 100%; height: auto; display: block;" />
+      <figcaption style="padding: 14px 18px 16px; font-size: .82rem; line-height: 1.5; color: var(--text-meta);">Ideation — mapping the service system</figcaption>
+    </figure>
+    <figure onClick="{{ r2 }}" style="margin: 0; cursor: pointer; background: #fff; border: 1px solid var(--border-default); border-radius: 18px; overflow: hidden; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/vessels/pg-09.jpg" alt="Initial concept — Vessels for Education" loading="lazy" style="width: 100%; height: auto; display: block;" />
+      <figcaption style="padding: 14px 18px 16px; font-size: .82rem; line-height: 1.5; color: var(--text-meta);">Concept 1 — Vessels for Education</figcaption>
+    </figure>
+  </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad) 24px;">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Solution
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Final Product</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Two initial directions — a community-oriented education platform and an exploration-first marketplace — converged into one accessible, map-first booking experience.</p>
+  </div>
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin-bottom: 72px;">
+    <div style="order: 1; border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default);">
+      <img src="assets/vessels/pg-12.jpg" alt="Vessels app — comprehensive search and Wappy AI assistant" loading="lazy" style="width: 100%; display: block;" />
+    </div>
+    <div style="order: 2;">
+      <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">01</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; color: var(--text-heading); margin-top: 14px;">Comprehensive &amp; convenient</h3>
+      <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body); max-width: 44ch;">A map-first main screen with a comprehensive search and filtering experience, backed by <strong>Wappy</strong> — an in-app AI assistant that filters activities from a text prompt and surfaces promotions, cutting search time significantly.</p>
+    </div>
+  </div>
+  <div data-grid="two" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin-bottom: 72px;">
+    <div style="order: 2; border-radius: 28px; overflow: hidden; border: 1px solid var(--border-default);">
+      <img src="assets/vessels/pg-13.jpg" alt="Vessels app — tracking, transparency and business tools" loading="lazy" style="width: 100%; display: block;" />
+    </div>
+    <div style="order: 1;">
+      <div style="font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--accent-pale); line-height: 1;">02</div>
+      <h3 style="font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; color: var(--text-heading); margin-top: 14px;">Transparent &amp; trusted</h3>
+      <p style="margin-top: 14px; font-size: 1rem; line-height: 1.8; color: var(--text-body); max-width: 44ch;">Effortless tracking of ongoing and past bookings, transparent business and safety information, and a dedicated <strong>Vessels for Businesses</strong> view — so operators can manage listings, promotions and bookings year-round.</p>
+    </div>
+  </div>
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 10px; flex-wrap: wrap; padding-bottom: 24px;">
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Search &amp; Filter</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Wappy AI Assistant</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Map + List Views</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Booking &amp; Payment</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Activity Support</x-import>
+      <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Chip" hint-size="auto,30px">Business Dashboard</x-import>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 96px 0;">
+  <div class="wrap">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Structure
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">Info Architecture</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Two connected apps — a customer-facing booking experience and a business-facing management console — mapped end to end before screens were drawn.</p>
+  </div>
+  <div data-grid="pair" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px;">
+    <figure onClick="{{ d0 }}" style="margin: 0; cursor: pointer; background: #fff; border: 1px solid var(--border-default); border-radius: 18px; overflow: hidden; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/vessels/pg-14.jpg" alt="Information architecture for business and customer apps" loading="lazy" style="width: 100%; height: auto; display: block;" />
+      <figcaption style="padding: 14px 18px 16px; font-size: .82rem; line-height: 1.5; color: var(--text-meta);">Info Architecture — Business &amp; Customer app</figcaption>
+    </figure>
+    <figure onClick="{{ d1 }}" style="margin: 0; cursor: pointer; background: #fff; border: 1px solid var(--border-default); border-radius: 18px; overflow: hidden; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <img src="assets/vessels/pg-15.jpg" alt="User journey map" loading="lazy" style="width: 100%; height: auto; display: block;" />
+      <figcaption style="padding: 14px 18px 16px; font-size: .82rem; line-height: 1.5; color: var(--text-meta);">User Journey Map</figcaption>
+    </figure>
+  </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding: 96px var(--container-pad);">
+  <div data-reveal="1" style="opacity: 0; transform: translateY(24px); display: flex; gap: 48px; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; margin-bottom: 36px;">
+    <div>
+      <div style="display: flex; align-items: center; gap: 8px; font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--accent);">
+        <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 7 }}" hint-size="7px,7px"></x-import>Full Case Study
+      </div>
+      <h2 style="font-family: var(--font-display); font-size: clamp(1.7rem,3.4vw,2.4rem); font-weight: 700; color: var(--text-heading); margin-top: 10px; line-height: 1.1;">All Pages</h2>
+    </div>
+    <p style="max-width: 46ch; font-size: .95rem; line-height: 1.75; color: var(--text-body);">Every spread from the original case study — click to browse the full process.</p>
+  </div>
+  <div data-grid="stats" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+    <sc-for list="{{ thumbs }}" as="t" hint-placeholder-count="8">
+      <button type="button" onClick="{{ t.onOpen }}" style="position: relative; padding: 0; border: 1px solid var(--border-default); background: #fff; border-radius: 18px; overflow: hidden; cursor: pointer; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+        <img src="{{ t.src }}" alt="Case study spread" loading="lazy" style="width: 100%; height: auto; display: block;" />
+        <span style="position: absolute; right: 10px; bottom: 10px; padding: 4px 10px; border-radius: 100px; background: rgba(18,74,104,.78); backdrop-filter: blur(4px); color: #fff; font-size: .68rem; letter-spacing: .04em;">{{ t.label }}</span>
+      </button>
+    </sc-for>
+  </div>
+
+  <div data-grid="stats" data-reveal="1" style="opacity: 0; transform: translateY(24px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--border-default);">
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Advisor</div>
+      <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Accenture</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Program</div>
+      <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">METU ID402</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Type</div>
+      <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">Graduation Project · Individual</div>
+    </div>
+    <div>
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Year</div>
+      <div style="margin-top: 8px; font-size: .92rem; font-weight: 500; color: var(--text-heading); line-height: 1.6;">2024</div>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt); padding: 72px 0;">
+  <div data-grid="two" class="wrap" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+    <a href="cita.html" style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 32px; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">← Previous</div>
+      <div style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.8rem); font-weight: 700; color: var(--text-heading); margin-top: 8px;">Cita</div>
+    </a>
+    <a href="velocity.html" style="background: #fff; border: 1px solid var(--border-default); border-radius: 18px; padding: 28px 32px; text-align: right; transition: box-shadow .35s ease, border-color .35s ease, transform .35s ease;" style-hover="box-shadow: var(--shadow-soft); border-color: transparent; transform: translateY(-4px);">
+      <div style="font-size: .72rem; text-transform: uppercase; letter-spacing: var(--tracking-meta); color: var(--text-meta);">Next →</div>
+      <div style="font-family: var(--font-display); font-size: clamp(1.3rem,2.6vw,1.8rem); font-weight: 700; color: var(--text-heading); margin-top: 8px;">Velocity</div>
+    </a>
+  </div>
+</section>
+
+<footer style="padding: 48px 0 64px;">
+  <div class="wrap" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--text-meta); font-size: var(--size-caption); letter-spacing: var(--tracking-meta); text-transform: uppercase; text-align: center;">
+    <span>© 2026 Eylül Talya Yücel</span>
+    <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.SignatureDot" size="{{ 6 }}" hint-size="6px,6px"></x-import>
+    <span>Industrial Design · Innovation Design Management</span>
+  </div>
+</footer>
+
+<sc-if value="{{ lightboxOpen }}" hint-placeholder-val="{{ false }}">
+  <x-import component-from-global-scope="TalyaYCelDesignSystem_8d263e.Lightbox" open="{{ true }}" images="{{ lbImages }}" title="{{ lbTitle }}" index="{{ lbIndex }}" on-index-change="{{ onIndexChange }}" on-close="{{ onClose }}" hint-size="100%,100%"></x-import>
+</sc-if>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>const Component = window.__pageLogic(DCLogic, React);</script>
+</body>
+</html>
