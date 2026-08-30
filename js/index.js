@@ -10,6 +10,7 @@ class Component extends DCLogic {
     this._mountCursor();
     this._mountRails();
     this._mountCollage();
+    this._mountSmoothScroll();
     if (!window.matchMedia('(hover: none)').matches) this._mountMagnets();
   }
 
@@ -44,6 +45,65 @@ class Component extends DCLogic {
       this._collageRaf = requestAnimationFrame(frame);
     };
     this._collageRaf = requestAnimationFrame(frame);
+  }
+
+  _mountSmoothScroll() {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+    const scrollerFor = (el) => {
+      let n = el.parentElement;
+      while (n && n !== document.body) {
+        const s = getComputedStyle(n);
+        if (n.scrollHeight > n.clientHeight + 1 && /auto|scroll/.test(s.overflowY)) return n;
+        n = n.parentElement;
+      }
+      const de = document.scrollingElement || document.documentElement;
+      if (de && de.scrollHeight > de.clientHeight + 1) return de;
+      if (document.body.scrollHeight > document.body.clientHeight + 1) return document.body;
+      return de || document.body;
+    };
+    const glide = (scroller, to) => {
+      const from = scroller.scrollTop;
+      const max = scroller.scrollHeight - scroller.clientHeight;
+      const dest = Math.max(0, Math.min(max, to));
+      const dist = dest - from;
+      if (Math.abs(dist) < 2) return;
+      const dur = Math.min(1500, Math.max(650, Math.abs(dist) * 0.55));
+      const t0 = performance.now();
+      const prev = scroller.style.scrollBehavior;
+      scroller.style.scrollBehavior = 'auto';
+      cancelAnimationFrame(this._glideRaf);
+      const step = (now) => {
+        const p = Math.min(1, (now - t0) / dur);
+        scroller.scrollTop = from + dist * ease(p);
+        if (p < 1) this._glideRaf = requestAnimationFrame(step);
+        else scroller.style.scrollBehavior = prev;
+      };
+      this._glideRaf = requestAnimationFrame(step);
+    };
+    this._onAnchorClick = (e) => {
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      const a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (!a) return;
+      const id = a.getAttribute('href').slice(1);
+      if (!id) return;
+      const target = document.getElementById(id);
+      if (!target) return;
+      e.preventDefault();
+      const nav = document.querySelector('.site-nav');
+      const offset = (nav ? nav.getBoundingClientRect().height : 0) + 18;
+      const drawerOpen = document.querySelector('.nav-drawer.open');
+      const go = () => {
+        const scroller = scrollerFor(target);
+        const base = scroller === document.body || scroller === document.documentElement || scroller === document.scrollingElement
+          ? scroller.scrollTop
+          : scroller.scrollTop - scroller.getBoundingClientRect().top;
+        glide(scroller, target.getBoundingClientRect().top + base - offset);
+      };
+      if (drawerOpen) { this._setNav(false); setTimeout(go, 260); } else { go(); }
+      if (history.replaceState) history.replaceState(null, '', '#' + id);
+    };
+    document.addEventListener('click', this._onAnchorClick);
   }
 
   _runLoader() {
@@ -214,6 +274,8 @@ class Component extends DCLogic {
 
   componentWillUnmount() {
     clearTimeout(this._t);
+    if (this._glideRaf) cancelAnimationFrame(this._glideRaf);
+    if (this._onAnchorClick) document.removeEventListener('click', this._onAnchorClick);
     if (this._collageRaf) cancelAnimationFrame(this._collageRaf);
     if (this._collageMove) window.removeEventListener('mousemove', this._collageMove);
     document.documentElement.style.overflow = '';
@@ -251,10 +313,10 @@ class Component extends DCLogic {
     ];
 
     const RAW_STRATEGY = [
-      { title: 'A Cappuccino War in Berlin', page: 'lap-coffee.html', tags: ['Brand Strategy', 'Consumer Research'], oneliner: "A brand strategy analysis of LAP Coffee — Berlin's cheapest cappuccino and its collision with the city it's expanding into.", partner: 'Innovation Design Management · Team of 5', detail: 'Brand Strategy', cover: 'assets/strategy/lap/01-cover.jpg', alt: 'A Cappuccino War in Berlin — illustrated title slide' },
+      { title: 'A Cappuccino War in Berlin', page: 'lap-coffee.html', tags: ['Brand Strategy', 'Consumer Research'], oneliner: "A brand strategy analysis of LAP Coffee — Berlin's cheapest cappuccino and its collision with the city it's expanding into.", partner: 'Innovation Design Management · Team of 5', detail: 'Brand Strategy', cover: 'assets/strategy/lap/01-cover-crop.jpg', alt: 'A Cappuccino War in Berlin — illustrated title slide' },
       { title: 'Nourish', page: 'nourish.html', tags: ['Business Model', 'Service Design'], oneliner: '“Eat with confidence” — a business model for rebuilding trust in everyday food decisions, not another calorie tracker.', partner: 'Business Model Design · Team of 6', detail: 'Concept', cover: 'assets/strategy/nourish/02-app-hero.jpg', alt: 'Nourish app screens on a green background' },
       { title: 'The Civic Organization Canvas', page: 'civic-canvas.html', tags: ['Strategy', 'Organizational Design'], oneliner: "Can Olivetti's coherence become a method? A nine-dimension canvas for checking whether a company's stated purpose shows up in its people, products, spaces, governance and numbers.", partner: 'Managing Change by Design · Team of 2', detail: 'Framework', cover: 'assets/strategy/civic-canvas/canvas-a3.png', alt: 'The Civic Organization Canvas — A3 printable canvas' },
-      { title: 'The Good Plastic Company', page: 'good-plastic.html', tags: ['Product Strategy', 'Circular Systems'], oneliner: 'Making existing plastic 100% good, with Polygood® — a product strategy turning invisible recycling into visible, credited contribution.', partner: 'Product Strategy · Team of 5', detail: 'Product Strategy', cover: 'assets/strategy/good-plastic/deck-16.jpg', alt: 'Recycled polystyrene panels in colour' },
+      { title: 'The Good Plastic Company', page: 'good-plastic.html', tags: ['Product Strategy', 'Circular Systems'], oneliner: 'Making existing plastic 100% good, with Polygood® — a product strategy turning invisible recycling into visible, credited contribution.', partner: 'Product Strategy · Team of 5', detail: 'Product Strategy', cover: 'assets/strategy/good-plastic/panels-hero.png', alt: 'Recycled polystyrene panels in colour' },
       { title: 'Corporate Artisan Hub', page: 'corporate-artisan.html', tags: ['Strategy', 'Business Model'], oneliner: 'From degrees to craft-based skill identity — a hybrid education, apprenticeship and talent-pipeline institution built on guild logic.', partner: 'Business Model & Management · Individual project', detail: 'Business Idea', cover: 'assets/strategy/corporate-artisan/photo-offices.png', alt: 'Office floors seen through a glass facade' },
     ];
 
