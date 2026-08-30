@@ -57,7 +57,7 @@ h1, h2, h3, h4{ overflow-wrap:break-word; text-wrap:pretty; }
 .contact-panel::after{ display:none !important; }
 
 /* ---------- Horizontal card rails ---------- */
-[data-rail]{ scrollbar-width:none; -ms-overflow-style:none; }
+[data-rail]{ scrollbar-width:none; -ms-overflow-style:none; overflow-y:hidden !important; overscroll-behavior-y:auto; }
 [data-rail]::-webkit-scrollbar{ display:none; height:0; }
 [data-rail] > *{ touch-action:pan-x pan-y; }
 
@@ -84,14 +84,22 @@ h1, h2, h3, h4{ overflow-wrap:break-word; text-wrap:pretty; }
   [data-worksection]{ margin-top:64px !important; }
 }
 
-/* ---------- Mobile card thumbnails: image first ---------- */
-@media (max-width:760px){
-  [data-scrim]{ background:linear-gradient(to top, rgba(9,11,13,.58) 0%, rgba(9,11,13,.16) 44%, rgba(9,11,13,0) 68%) !important; }
-  [data-card] [data-card-desc], [data-card] [data-card-meta]{ display:none !important; }
-  [data-card] [data-card-tags] > *:nth-child(n+2){ display:none !important; }
-  [data-card] h3{ margin-top:10px !important; }
-  [data-card] [data-card-tags] + h3{ margin-top:10px !important; }
-  [data-rail] [data-card] > div:last-child{ padding:18px 20px !important; }
+/* ---------- Hover veil + elevation: signature blue, never near-black ---------- */
+:root{ --shadow-soft:0 20px 50px -25px rgba(31,111,156,.42); }
+[data-scrim]{ background:linear-gradient(to top, rgba(31,111,156,.86) 0%, rgba(31,111,156,.38) 42%, rgba(31,111,156,0) 72%) !important; }
+
+/* ---------- Touch card thumbnails: title only, image gets the room ---------- */
+@media (max-width:1024px){
+  [data-scrim]{ background:linear-gradient(to top, rgba(31,111,156,.86) 0%, rgba(31,111,156,.34) 40%, rgba(31,111,156,0) 68%) !important; }
+  [data-card] [data-card-desc],
+  [data-card] [data-card-meta],
+  [data-card] [data-card-tags]{ display:none !important; }
+  [data-card] h3{ margin-top:0 !important; font-size:1.05rem !important; }
+  [data-rail] [data-card] > div:last-child{ padding:16px 18px !important; }
+}
+@media (max-width:640px){
+  [data-card] h3{ font-size:.98rem !important; }
+  [data-rail] [data-card] > div:last-child{ padding:14px 16px !important; }
 }
 
 /* ---------- Vertical rhythm ---------- */
